@@ -1,0 +1,1338 @@
+[
+  {
+    "batch": "precedence",
+    "name": "pc-hist.json",
+    "url": "https://api.github.com/repos/FlareZ123/sniper/commits?path=problems%2Fdyck-transposition-spectral-gap&per_page=100&until=2026-12-13T12%3A42%3A31Z",
+    "utc": "2026-12-13T12:42:31.858208+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:33 GMT",
+    "bytes": 63738,
+    "sha256": "72a692ba719bdcd4e716fd8515d8906ed697ea49c981ca1deb9244de55c39992"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-author.json",
+    "url": "https://api.github.com/repos/Gabo-Naj/dyck-paths-mixing/commits?per_page=20&until=2026-12-13T12%3A42%3A31Z",
+    "utc": "2026-12-13T12:42:31.859166+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:33 GMT",
+    "bytes": 3110,
+    "sha256": "0e46cde7882c4e49ee62c764562631a265fc988354fd17b4958ec9939459028f"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-issue.json",
+    "url": "https://api.github.com/repos/the-omega-institute/trureturing/issues/42485",
+    "utc": "2026-12-13T12:42:31.859823+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:33 GMT",
+    "bytes": 5824,
+    "sha256": "cff18d2bd3691ad768aa6da564e5791a9872d30ef29dde31e9512cb57f93b11e"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-comments.json",
+    "url": "https://api.github.com/repos/the-omega-institute/trureturing/issues/42485/comments?per_page=100",
+    "utc": "2026-12-13T12:42:31.886509+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:33 GMT",
+    "bytes": 13412,
+    "sha256": "47cba4174a5cb5362ae5965ffc839af839800ad4fa4a7c54b222d7afbb69b28d"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-status.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/HEAD/problems/dyck-transposition-spectral-gap/README.md",
+    "utc": "2026-12-13T12:42:32.335199+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:33 GMT",
+    "bytes": 14969,
+    "sha256": "d988e497245d41516fda322705792be280d7ebe67054d70f779043d2b5d8533f"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-index.html",
+    "url": "https://arxiv.org/abs/2612.13484",
+    "utc": "2026-12-13T12:42:32.420758+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-version.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=id%3A2612.13484&sortBy=submittedDate&sortOrder=descending&max_results=40",
+    "utc": "2026-12-13T12:42:32.434995+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:34 GMT",
+    "bytes": 2747,
+    "sha256": "fd582c27da04d4de5bffb075d29a299fd57948d1afd95a9bd3c6496cc892b87b"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-keyword.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3ADyck+AND+%28all%3Atranspositions+OR+all%3Atransposition+OR+all%3A%22spectral+gap%22%29&sortBy=submittedDate&sortOrder=descending&max_results=80",
+    "utc": "2026-12-13T12:42:32.607956+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-matroid.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=%28all%3A%22Catalan+matroid%22+OR+all%3A%22Schubert+matroid%22+OR+all%3A%22lattice+path+matroid%22%29+AND+%28all%3A%22spectral%22+OR+all%3A%22gap%22+OR+all%3A%22mixing%22%29&sortBy=submittedDate&sortOrder=descending&max_results=60",
+    "utc": "2026-12-13T12:42:32.743525+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-doi.json",
+    "url": "https://api.datacite.org/dois?query=%222612.13484%22+OR+%28%22Dyck%22+AND+%28%22Laplacian%22+OR+%22random+transposition%22+OR+%22spectral+gap%22%29%29&page%5Bsize%5D=50",
+    "utc": "2026-12-13T12:42:32.919224+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:35 GMT",
+    "bytes": 80891,
+    "sha256": "cc543841ff059a9ed899c746823cd5ad563fe8ff11c0fcb6206437cb5249b166"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-dc-window.json",
+    "url": "https://api.datacite.org/dois?query=%28%28%22Dyck%22+AND+%28%22gap%22+OR+%22transposition%22+OR+%22transpositions%22+OR+%22exchange%22%29%29+OR+%22Najmias%22+OR+%222612.13484%22%29+AND+created%3A%5B2026-12-11+TO+2026-12-14%5D&page%5Bsize%5D=50",
+    "utc": "2026-12-13T12:42:34.791767+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:37 GMT",
+    "bytes": 56441,
+    "sha256": "c475bfc9a51f8c4ac44e779c04381888fc1e75be17073badcc59117a23ea719f"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-oa-id.json",
+    "url": "https://api.openalex.org/works/https://doi.org/10.48550/arXiv.2612.13484",
+    "utc": "2026-12-13T12:42:36.559738+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:38 GMT",
+    "bytes": 14786,
+    "sha256": "3c4f6d17360dc0b57210bdd483c334d1e4e63ded066b24878db4a48df3e795aa"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-oa-full.json",
+    "url": "https://api.openalex.org/works?search=%22Dyck%22+AND+%22transposition%22+AND+%22spectral+gap%22&per_page=25",
+    "utc": "2026-12-13T12:42:37.171554+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:39 GMT",
+    "bytes": 437955,
+    "sha256": "28fbe521730d9455ebe2f6f2e7824734f057e1afc536f19d454e243951e346c4"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-scholar.json",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/arXiv:2612.13484?fields=title,citationCount,citations.title,citations.url",
+    "utc": "2026-12-13T12:42:38.675645+00:00",
+    "error": "HTTP Error 429: "
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-cr.json",
+    "url": "https://api.crossref.org/works?query.bibliographic=Dyck+paths+transposition+gap+Catalan+matroid+spectral+Laplacian&rows=80",
+    "utc": "2026-12-13T12:42:38.933637+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:41 GMT",
+    "bytes": 353799,
+    "sha256": "beb5a3bc894b6ddfaa655204fc792875f9c6259872b86dc98ce0c6e0fa6b6caa"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-zen.json",
+    "url": "https://zenodo.org/api/records?q=Dyck+AND+%28%22spectral+gap%22+OR+%22transpositions%22%29&size=40",
+    "utc": "2026-12-13T12:42:41.177981+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-mo.json",
+    "url": "https://api.stackexchange.com/2.3/search/advanced?site=mathoverflow&q=Dyck+spectral+gap&order=desc&sort=creation",
+    "utc": "2026-12-13T12:42:42.131820+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:43 GMT",
+    "bytes": 67,
+    "sha256": "f71d241b0378e02e364e4deea18379e50a48349795daccc4bff08c84ae056f8a"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-gh-0.json",
+    "url": "https://api.github.com/search/commits?q=%22Dyck%22+%22gap%22+committer-date%3A%3E%3D2026-12-11&per_page=50",
+    "utc": "2026-12-13T12:42:42.441029+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:44 GMT",
+    "bytes": 32665,
+    "sha256": "fe8b3b026842294edb9737465450fad8e99f720114e3bc1ee82cf27b695cdd78"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-gh-1.json",
+    "url": "https://api.github.com/search/commits?q=%22Dyck%22+%22transposition%22+committer-date%3A%3E%3D2026-12-08&per_page=50",
+    "utc": "2026-12-13T12:42:43.170409+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:44 GMT",
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-gh-2.json",
+    "url": "https://api.github.com/search/commits?q=%222612.13484%22&per_page=50",
+    "utc": "2026-12-13T12:42:43.658355+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:45 GMT",
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-gh-3.json",
+    "url": "https://api.github.com/search/commits?q=%22Najmias%22+%22Tetali%22&per_page=50",
+    "utc": "2026-12-13T12:42:44.256862+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:45 GMT",
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-gh-4.json",
+    "url": "https://api.github.com/search/commits?q=%22Catalan+matroid%22+%22gap%22&per_page=50",
+    "utc": "2026-12-13T12:42:44.660135+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:46 GMT",
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-gh-5.json",
+    "url": "https://api.github.com/search/commits?q=%22Schubert%22+%22ballot%22+%22gap%22&per_page=50",
+    "utc": "2026-12-13T12:42:45.416060+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:47 GMT",
+    "bytes": 33109,
+    "sha256": "c20d7535534141ed3f835d39e81d228a25c3f1732ef0e6d354f852b6f74c2e38"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-gh-6.json",
+    "url": "https://api.github.com/search/issues?q=%22Dyck%22+%22transposition%22+in%3Atitle%2Cbody%2Ccomments&per_page=50",
+    "utc": "2026-12-13T12:42:46.528487+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:48 GMT",
+    "bytes": 282293,
+    "sha256": "d905aec18509c78a3f3ef3cde19690fb68ce0b92fdc96455d3f7440e59cff371"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-gh-7.json",
+    "url": "https://api.github.com/search/issues?q=%22Najmias%22+%22Tetali%22+in%3Atitle%2Cbody%2Ccomments&per_page=50",
+    "utc": "2026-12-13T12:42:47.606357+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:49 GMT",
+    "bytes": 25842,
+    "sha256": "595ae4282744c8ced8c00029666c2f2533e0760e37ba7f25a204be528164604d"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-gh-8.json",
+    "url": "https://api.github.com/search/repositories?q=%22Dyck%22+%22transpositions%22+in%3Areadme+pushed%3A%3E%3D2026-12-08&per_page=50",
+    "utc": "2026-12-13T12:42:48.195815+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:50 GMT",
+    "bytes": 67270,
+    "sha256": "72a7858ceb8891d9bd0f3a77a744e3b4eff8d49f598fafe96ae749b8e543b52f"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-gh-9.json",
+    "url": "https://api.github.com/search/repositories?q=%22Najmias%22+%22Tetali%22+in%3Areadme&per_page=50",
+    "utc": "2026-12-13T12:42:48.961936+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:50 GMT",
+    "bytes": 5369,
+    "sha256": "668cfd82beb04be7ea664cadf815689ab98ba49e79b6e4e195f79a2dcadb7172"
+  },
+  {
+    "batch": "precedence",
+    "name": "pc-gh-10.json",
+    "url": "https://api.github.com/search/repositories?q=%22Dyck%22+%22spectral+gap%22+in%3Areadme+pushed%3A%3E%3D2026-12-11&per_page=50",
+    "utc": "2026-12-13T12:42:49.334825+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:42:50 GMT",
+    "bytes": 22586,
+    "sha256": "6695a70071409a2ec22b9f1599b83bceb699b868bcd5c5974373db0308911f6b"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-sept.json",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.22556925",
+    "utc": "2026-12-13T12:44:25.308162+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:27 GMT",
+    "bytes": 7440,
+    "sha256": "8f64ad2d16c2118843a3e55a6a235c5e5059070d9affd9f424e16a1f864042da"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-sept.pdf",
+    "url": "https://zenodo.org/records/22556925/files/dyck-transpositions-n-log-n-0.1.0-candidate.pdf",
+    "utc": "2026-12-13T12:44:25.308778+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-septdoc.json",
+    "url": "https://zenodo.org/api/records/22556925",
+    "utc": "2026-12-13T12:44:25.309566+00:00",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-cites.json",
+    "url": "https://api.openalex.org/works?filter=cites%3AW7249840104&per_page=100",
+    "utc": "2026-12-13T12:44:25.310049+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:27 GMT",
+    "bytes": 971,
+    "sha256": "9548b4b015a7f99ebf0cedc8f9760376e37b2db5fbae25ffe7864775980abf21"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-dcfull.json",
+    "url": "https://api.datacite.org/dois?query=titles.title%3A%28Dyck+AND+%28transpositions+OR+transposition+OR+mixing+OR+gap%29%29&page%5Bsize%5D=50",
+    "utc": "2026-12-13T12:44:25.859179+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:28 GMT",
+    "bytes": 12771,
+    "sha256": "3ae4a0fc5e17b4d161eec668fbf78bdf301c5a69a8eb01395a4b018f35edc5af"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-dcalt.json",
+    "url": "https://api.datacite.org/dois?query=%28%22Catalan+matroid%22+OR+%22lattice+path+matroids%22+OR+%22Schubert+matroids%22%29+AND+%28%22spectral+gap%22+OR+%22basis+exchange%22+OR+%22random+walk%22%29&page%5Bsize%5D=50",
+    "utc": "2026-12-13T12:44:26.378455+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:29 GMT",
+    "bytes": 292,
+    "sha256": "17cca591e846269d2b408d5a30bdd02124016b24526367283009108f8740ef63"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-oaalt.json",
+    "url": "https://api.openalex.org/works?search=%22Catalan+matroid%22+AND+%22spectral+gap%22&per_page=25",
+    "utc": "2026-12-13T12:44:26.382820+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:28 GMT",
+    "bytes": 102441,
+    "sha256": "a2ffef77a723643da70d7fb963519e20574827cbe905bf4fdc451a17108f835c"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-oaexchange.json",
+    "url": "https://api.openalex.org/works?search=%22basis+exchange%22+AND+%22Dyck%22+AND+%22gap%22&per_page=25",
+    "utc": "2026-12-13T12:44:26.646858+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:28 GMT",
+    "bytes": 100477,
+    "sha256": "a9c3ce1da6a165f0bc7724229506c794b007441e54663f957d4c7e2547892b22"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-alt1.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Dyck%22+AND+%28all%3A%22transposition%22+OR+all%3A%22spectral+gap%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+    "utc": "2026-12-13T12:44:27.205498+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:28 GMT",
+    "bytes": 18737,
+    "sha256": "067621cc61bab0bc69ff22b26640c1dbcc689590662a5c488acfa7c40ff17a39"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-alt2.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22lattice+path+matroids%22+AND+all%3A%22mixing%22&sortBy=submittedDate&sortOrder=descending&max_results=10",
+    "utc": "2026-12-13T12:44:27.304610+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:29 GMT",
+    "bytes": 2187,
+    "sha256": "06a994ab7cc2574b639875fb1c5663f6816ddaa2b2b4b322b2827e2da9c6d8f2"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-alt3.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Catalan+matroid%22+AND+all%3A%22gap%22&sortBy=submittedDate&sortOrder=descending&max_results=10",
+    "utc": "2026-12-13T12:44:27.386921+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:29 GMT",
+    "bytes": 752,
+    "sha256": "f54dc23304a172703c05a1d48dc010d6332d9085073eda3bc5f6d1d8fefaeaa4"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-alt4.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Schubert%22+AND+all%3A%22spectral+gap%22+AND+all%3A%22matroid%22&sortBy=submittedDate&sortOrder=descending&max_results=15",
+    "utc": "2026-12-13T12:44:27.732380+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-alt5.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Dyck%22+AND+all%3A%22transpositions%22&sortBy=submittedDate&sortOrder=descending&max_results=20",
+    "utc": "2026-12-13T12:44:27.767927+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:29 GMT",
+    "bytes": 7369,
+    "sha256": "07e2c5bc7aa1c195308352f8879d0bc4e2d0d8ef62fa54e154164c5eab09012e"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-ghsep.json",
+    "url": "https://api.github.com/search/commits?q=%22AIM-PROBABILITY-0039%22&per_page=50",
+    "utc": "2026-12-13T12:44:27.800162+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:29 GMT",
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-ghexact.json",
+    "url": "https://api.github.com/search/issues?q=%22Dyck%22+%22exact+gap%22+in%3Atitle%2Cbody%2Ccomments&per_page=50",
+    "utc": "2026-12-13T12:44:27.903253+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:30 GMT",
+    "bytes": 728953,
+    "sha256": "e35300d23aecf546624b63c0413e01f09488926959c15bf7216b2c14f32fca8f"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-ghmore.json",
+    "url": "https://api.github.com/search/commits?q=%22Dyck%22+%22Laplacian%22+committer-date%3A%3E%3D2026-12-08&per_page=50",
+    "utc": "2026-12-13T12:44:28.217334+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:30 GMT",
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-ghballot.json",
+    "url": "https://api.github.com/search/commits?q=%22ballot%22+%22gap%22+%22Schur%22+committer-date%3A%3E%3D2026-12-08&per_page=50",
+    "utc": "2026-12-13T12:44:28.254999+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:30 GMT",
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-ghzen.json",
+    "url": "https://api.github.com/search/commits?q=%22Dyck%22+%22spectral%22+committer-date%3A%3E%3D2026-12-08&per_page=50",
+    "utc": "2026-12-13T12:44:28.886002+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:30 GMT",
+    "bytes": 33437,
+    "sha256": "48dd4afb1e3e937ed8fd9266dd10fa144a30a6dec5f0dce86955670d847961f7"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-schol.json",
+    "url": "https://api.semanticscholar.org/graph/v1/paper/ARXIV:2612.13484/citations?fields=title",
+    "utc": "2026-12-13T12:44:29.066713+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:30 GMT",
+    "bytes": 26,
+    "sha256": "b890c0f15f5c03ba84c2ef5ace10d4d63f07c6388916be8151f53ffbb7a0b479"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-author-branches.json",
+    "url": "https://api.github.com/repos/Gabo-Naj/dyck-paths-mixing/branches",
+    "utc": "2026-12-13T12:44:29.555098+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:31 GMT",
+    "bytes": 208,
+    "sha256": "46f1d4c8b644de3a2eff7c5cbbd79657c97d444cb7adfec0ab11ed2f69007d9a"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-authors-pr.json",
+    "url": "https://api.github.com/repos/Gabo-Naj/dyck-paths-mixing/pulls?state=all",
+    "utc": "2026-12-13T12:44:29.555379+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "more-precedence",
+    "name": "pc-dossiers-pr.json",
+    "url": "https://api.github.com/repos/FlareZ123/sniper/pulls?state=all&per_page=50",
+    "utc": "2026-12-13T12:44:29.612272+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:44:31 GMT",
+    "bytes": 765783,
+    "sha256": "078fc4158950c984aa8b6359a9bfc811e8d6913ffcab34f237e88206fcc61221"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-tree.json",
+    "url": "https://api.github.com/repos/ipitchford/dyck-transpositions-n-log-n/git/trees/HEAD?recursive=1",
+    "utc": "2026-12-13T12:47:38.458545+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:40 GMT",
+    "bytes": 22865,
+    "sha256": "7addd1755fbed906dff6245130451130b5c09d06cca01d6b7eafc0232180cdba"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-release.json",
+    "url": "https://api.github.com/repos/ipitchford/dyck-transpositions-n-log-n/releases/tags/v0.1.0-candidate",
+    "utc": "2026-12-13T12:47:38.459149+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:40 GMT",
+    "bytes": 8784,
+    "sha256": "aea7abd1b7881c0be699dde68a51d6236d7fa1c60d93ced6ee790530996913c6"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-sept.md",
+    "url": "https://raw.githubusercontent.com/ipitchford/dyck-transpositions-n-log-n/HEAD/README.md",
+    "utc": "2026-12-13T12:47:38.460029+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:40 GMT",
+    "bytes": 2596,
+    "sha256": "9fbcc54e22afdcc22d9ef24aa04270ee339461bb7a3d07b5d9cc5e945b4783dc"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-sept-tag.md",
+    "url": "https://raw.githubusercontent.com/ipitchford/dyck-transpositions-n-log-n/v0.1.0-candidate/README.md",
+    "utc": "2026-12-13T12:47:38.460635+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:40 GMT",
+    "bytes": 2596,
+    "sha256": "9fbcc54e22afdcc22d9ef24aa04270ee339461bb7a3d07b5d9cc5e945b4783dc"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-sept-tag.json",
+    "url": "https://api.github.com/repos/ipitchford/dyck-transpositions-n-log-n/git/trees/v0.1.0-candidate?recursive=1",
+    "utc": "2026-12-13T12:47:38.897194+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:40 GMT",
+    "bytes": 22865,
+    "sha256": "7addd1755fbed906dff6245130451130b5c09d06cca01d6b7eafc0232180cdba"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-sept-refs.json",
+    "url": "https://api.github.com/repos/ipitchford/dyck-transpositions-n-log-n/contents",
+    "utc": "2026-12-13T12:47:38.932939+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:40 GMT",
+    "bytes": 84272,
+    "sha256": "2fd039e96bcb7c9c360ffbbd07f3b124cbf41eab915b3febf48323e399377cde"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-sept-history.json",
+    "url": "https://api.github.com/repos/ipitchford/dyck-transpositions-n-log-n/commits?per_page=10",
+    "utc": "2026-12-13T12:47:38.935861+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:40 GMT",
+    "bytes": 2865,
+    "sha256": "0a46ecba6c2711bcd738cee5a771953503d2dd2bb6e9803ea6e0dfcd2b396584"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-authors-pr2.json",
+    "url": "https://api.github.com/repos/Gabo-Naj/dyck-paths-mixing/pulls?state=all&per_page=20",
+    "utc": "2026-12-13T12:47:39.007100+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:40 GMT",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-author-forks.json",
+    "url": "https://api.github.com/repos/Gabo-Naj/dyck-paths-mixing/forks",
+    "utc": "2026-12-13T12:47:39.354869+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:40 GMT",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-meta-index.json",
+    "url": "https://api.openalex.org/works/W7210268435",
+    "utc": "2026-12-13T12:47:39.365930+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:41 GMT",
+    "bytes": 12936,
+    "sha256": "e3f55a6cefb194b56a3ba6c63a27e429ac41f2269a6b54ebb2b4a5c1069f2ebb"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-author-timeline.json",
+    "url": "https://api.github.com/repos/the-omega-institute/trureturing/issues/42485/timeline",
+    "utc": "2026-12-13T12:47:39.370494+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:40 GMT",
+    "bytes": 16685,
+    "sha256": "6952ee437a3c0d8510acf6d9fbf6c53699f4694b6bbd8e98390ab5f007e16fb9"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-datacite-related.json",
+    "url": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.48550%2FarXiv.2612.13484%22&page%5Bsize%5D=50",
+    "utc": "2026-12-13T12:47:39.386918+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:45 GMT",
+    "bytes": 205,
+    "sha256": "1b65c2093548b9deef2da35a218c2bade845c96d6f9062de443cffcdfd8f0346"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-gh-source.json",
+    "url": "https://api.github.com/search/issues?q=%22dyck-paths-mixing%22+in%3Atitle%2Cbody%2Ccomments&per_page=50",
+    "utc": "2026-12-13T12:47:39.692409+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:47:41 GMT",
+    "bytes": 5898,
+    "sha256": "6b13ec5ecdf9cce420ddc665e6aba82f1f62040753febc0c0c10608789b798ec"
+  },
+  {
+    "batch": "authors-precedence",
+    "name": "pc-gh-dossier.json",
+    "url": "https://api.github.com/search/issues?q=%22dyck-transposition-spectral-gap%22+in%3Atitle%2Cbody%2Ccomments&per_page=50",
+    "utc": "2026-12-13T12:47:39.840614+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "sep-precedence",
+    "name": "pc-sept-paper.tex",
+    "url": "https://raw.githubusercontent.com/ipitchford/dyck-transpositions-n-log-n/efb0dcd5a18aa6dad2597b8bd935a8c44a6df6a8/paper.tex",
+    "utc": "2026-12-13T12:49:29.235888+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:49:30 GMT",
+    "bytes": 30884,
+    "sha256": "25c7ec2d53890ad98f03d703e963854034e47111892b07ddb6dd189908b191b9"
+  },
+  {
+    "batch": "sep-precedence",
+    "name": "pc-sept-CLAIMS.json",
+    "url": "https://raw.githubusercontent.com/ipitchford/dyck-transpositions-n-log-n/efb0dcd5a18aa6dad2597b8bd935a8c44a6df6a8/CLAIMS.json",
+    "utc": "2026-12-13T12:49:29.236706+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:49:30 GMT",
+    "bytes": 847,
+    "sha256": "34ca624dd55e88822768d73579c25e37a62b75d00f17125be5d2f32c767449e0"
+  },
+  {
+    "batch": "sep-precedence",
+    "name": "pc-sept-FULL_SOLUTION.md",
+    "url": "https://raw.githubusercontent.com/ipitchford/dyck-transpositions-n-log-n/efb0dcd5a18aa6dad2597b8bd935a8c44a6df6a8/FULL_SOLUTION.md",
+    "utc": "2026-12-13T12:49:29.237228+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:49:30 GMT",
+    "bytes": 17349,
+    "sha256": "801da248bdc909957d553ad4617a62e41fa24199c92c626016c8bff4ab19dda7"
+  },
+  {
+    "batch": "sep-precedence",
+    "name": "pc-sept-paper.pdf",
+    "url": "https://raw.githubusercontent.com/ipitchford/dyck-transpositions-n-log-n/efb0dcd5a18aa6dad2597b8bd935a8c44a6df6a8/paper.pdf",
+    "utc": "2026-12-13T12:49:29.237667+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:49:30 GMT",
+    "bytes": 359003,
+    "sha256": "6c654c1cddacc5f43a93fc0d40321a99d025c65a632a64635efc0faae0c973f7"
+  },
+  {
+    "batch": "sep-precedence",
+    "name": "pc-sept-CURVATURE_ROUTE.md",
+    "url": "https://raw.githubusercontent.com/ipitchford/dyck-transpositions-n-log-n/efb0dcd5a18aa6dad2597b8bd935a8c44a6df6a8/CURVATURE_ROUTE.md",
+    "utc": "2026-12-13T12:49:29.676935+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:49:31 GMT",
+    "bytes": 8758,
+    "sha256": "2a8a8b4aedf7a5132004c9a899173565743f75cd326d0d44a6f77af5a95355a8"
+  },
+  {
+    "batch": "sep-precedence",
+    "name": "pc-sept-COUPLING_ROUTE.md",
+    "url": "https://raw.githubusercontent.com/ipitchford/dyck-transpositions-n-log-n/efb0dcd5a18aa6dad2597b8bd935a8c44a6df6a8/COUPLING_ROUTE.md",
+    "utc": "2026-12-13T12:49:29.730260+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:49:31 GMT",
+    "bytes": 11956,
+    "sha256": "bf33b6cbd60b7a04a09714b96c4f0bb9cf06cd8cbb87f488881506d8b1bc8ca1"
+  },
+  {
+    "batch": "sep-precedence",
+    "name": "pc-zixuan.json",
+    "url": "https://api.datacite.org/dois/10.5281/zenodo.25146829",
+    "utc": "2026-12-13T12:49:29.739865+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:49:32 GMT",
+    "bytes": 11597,
+    "sha256": "d876ce341574a27836164e89cc679e585c118a96a45f83e9739c542ed38ba0c5"
+  },
+  {
+    "batch": "sep-precedence",
+    "name": "pc-related-zen.json",
+    "url": "https://api.datacite.org/dois?query=relatedIdentifiers.relatedIdentifier%3A%2210.5281%2Fzenodo.25146829%22&page%5Bsize%5D=50",
+    "utc": "2026-12-13T12:49:29.942499+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 12:49:32 GMT",
+    "bytes": 5001,
+    "sha256": "97fbfd4ce5e210da4ff66ea9e21d4f0850679f00215f88fc9c31452e6d90927d"
+  },
+  {
+    "batch": "sep-precedence",
+    "name": "pc-gh-more.json",
+    "url": "https://api.github.com/search/issues?q=%22dyck-transposition-spectral-gap%22&per_page=50",
+    "utc": "2026-12-13T12:49:30.075799+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-up-history.json",
+    "url": "https://api.github.com/repos/FlareZ123/sniper/commits?path=problems%2Fdyck-transposition-spectral-gap&until=2026-12-13T13%3A05%3A00Z&per_page=5",
+    "utc": "2026-12-13T13:05:00.245607+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:05:02 GMT",
+    "bytes": 16742,
+    "sha256": "41ee2cb9f37cd913040c8a7d423001a3952b60888be9ffb827b4c9599a7da153"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-author-history.json",
+    "url": "https://api.github.com/repos/Gabo-Naj/dyck-paths-mixing/commits?until=2026-12-13T13%3A05%3A00Z&per_page=5",
+    "utc": "2026-12-13T13:05:00.247557+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:05:01 GMT",
+    "bytes": 3110,
+    "sha256": "0e46cde7882c4e49ee62c764562631a265fc988354fd17b4958ec9939459028f"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-reg.json",
+    "url": "https://api.github.com/repos/the-omega-institute/trureturing/issues/42485",
+    "utc": "2026-12-13T13:05:00.247933+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-reg-comments.json",
+    "url": "https://api.github.com/repos/the-omega-institute/trureturing/issues/42485/comments",
+    "utc": "2026-12-13T13:05:00.248420+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:05:01 GMT",
+    "bytes": 13412,
+    "sha256": "47cba4174a5cb5362ae5965ffc839af839800ad4fa4a7c54b222d7afbb69b28d"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-latest-arxiv.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Dyck%22+AND+%28all%3A%22transposition%22+OR+all%3A%22spectral+gap%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+    "utc": "2026-12-13T13:05:00.781891+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:05:02 GMT",
+    "bytes": 18737,
+    "sha256": "067621cc61bab0bc69ff22b26640c1dbcc689590662a5c488acfa7c40ff17a39"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-recent-dc.json",
+    "url": "https://api.datacite.org/dois?query=%28%28%22Dyck%22+AND+%28%22gap%22+OR+%22transpositions%22+OR+%22Laplacian%22+OR+%22transposition%22%29%29+OR+%22Najmias%22+OR+%222612.13484%22%29+AND+created%3A%5B2026-12-11+TO+2026-12-14%5D&page%5Bsize%5D=50",
+    "utc": "2026-12-13T13:05:00.835969+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:05:03 GMT",
+    "bytes": 56442,
+    "sha256": "f589e6a3da91e8a65aa4a088cd68c5fe2e4273204229e863d34d1e02fd99224e"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-recent-gh.json",
+    "url": "https://api.github.com/search/commits?q=%22Dyck%22+%22gap%22+committer-date%3A2026-12-11..2026-12-14&per_page=50",
+    "utc": "2026-12-13T13:05:00.979940+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-recent-gh-2.json",
+    "url": "https://api.github.com/search/commits?q=%22Dyck%22+%22transposition%22+committer-date%3A2026-12-11..2026-12-14&per_page=50",
+    "utc": "2026-12-13T13:05:01.030111+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:05:02 GMT",
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-recent-gh-3.json",
+    "url": "https://api.github.com/search/commits?q=%222612.13484%22+committer-date%3A2026-12-11..2026-12-14&per_page=50",
+    "utc": "2026-12-13T13:05:01.562476+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:05:03 GMT",
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-recent-issue.json",
+    "url": "https://api.github.com/search/issues?q=%22Najmias%22+%22Tetali%22+in%3Atitle%2Cbody%2Ccomments&per_page=50",
+    "utc": "2026-12-13T13:05:02.335496+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-latest-repo.json",
+    "url": "https://api.github.com/search/repositories?q=%22Dyck%22+%22spectral+gap%22+in%3Areadme+pushed%3A%3E%3D2026-12-11&per_page=50",
+    "utc": "2026-12-13T13:05:03.321804+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:05:04 GMT",
+    "bytes": 22586,
+    "sha256": "97b2db3f866d1bcc2eeb2bbdb8e72827f7c19f214aaf12a1c0cf9a81d88aeea4"
+  },
+  {
+    "batch": "end-precedence",
+    "name": "pe-zen-github.json",
+    "url": "https://api.github.com/repos/eli3360593302-hue/published-preprints/commits?since=2026-12-13T07%3A31%3A55Z&per_page=10",
+    "utc": "2026-12-13T13:05:03.810731+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-README.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/README.md",
+    "utc": "2026-12-13T13:31:17.390439+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:19 GMT",
+    "bytes": 14969,
+    "sha256": "d988e497245d41516fda322705792be280d7ebe67054d70f779043d2b5d8533f"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-arbitrary-matching-parity-agent13.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/arbitrary-matching-parity-agent13.md",
+    "utc": "2026-12-13T13:31:17.391613+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:19 GMT",
+    "bytes": 3960,
+    "sha256": "1e7eb39148c2244f835d45cfcb8583361347a3fe878920035e487f4015e0978f"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-ballot-bulk-gap-agent74.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/ballot-bulk-gap-agent74.md",
+    "utc": "2026-12-13T13:31:17.392045+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:19 GMT",
+    "bytes": 12606,
+    "sha256": "ce5fb18ee79304908bb721a7fc2b05c0a38034897a0b85fd70dd9470112b3318"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-ballot-johnson-degree-agent74.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/ballot-johnson-degree-agent74.md",
+    "utc": "2026-12-13T13:31:17.393084+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:19 GMT",
+    "bytes": 8518,
+    "sha256": "5075993238eaf1b16d5b53a9d41c16fa8515deda571a3f474c0b01d004fddae3"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-ballot-linear-bulk-agent74.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/ballot-linear-bulk-agent74.md",
+    "utc": "2026-12-13T13:31:17.872573+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:19 GMT",
+    "bytes": 9172,
+    "sha256": "800d8b06d7dc801ec2cb856c97e61a61916287a44cedab4fb4069fd15ef013e8"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-ballot-rank10-agent13.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/ballot-rank10-agent13.md",
+    "utc": "2026-12-13T13:31:17.885891+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:19 GMT",
+    "bytes": 5262,
+    "sha256": "0b8a9ffba3f5c582ea0a34aecff4081fab8247f9f1413c24556a0c72a8f940b2"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-ballot-rank89-agent13.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/ballot-rank89-agent13.md",
+    "utc": "2026-12-13T13:31:17.886420+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:19 GMT",
+    "bytes": 11289,
+    "sha256": "459ff36c4c1fbe5c7cdecbb4deb820ae1de5cf2f0db976f03500b6a95e7b8b49"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-bulk-antisymmetry-agent104.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/bulk-antisymmetry-agent104.md",
+    "utc": "2026-12-13T13:31:17.886637+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-critical-cut-threshold-agent74.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/critical-cut-threshold-agent74.md",
+    "utc": "2026-12-13T13:31:18.228227+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:19 GMT",
+    "bytes": 7799,
+    "sha256": "ad08123e44bd84f52eccd4588d01698e9dd43c1a1fdb9ae751ef699a27e7243a"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-critical-schur-agent74.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/critical-schur-agent74.md",
+    "utc": "2026-12-13T13:31:18.233809+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:19 GMT",
+    "bytes": 11969,
+    "sha256": "5741146d9adad66f2268a373548865f4bc3eef5f7e196555a2dfdb76330aa504"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-deletion-contraction-agent13.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/deletion-contraction-agent13.md",
+    "utc": "2026-12-13T13:31:18.266695+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:19 GMT",
+    "bytes": 10005,
+    "sha256": "54d6311a16bc364bbdccddca871b76ecb43d6daed2bec8aa5447c4f7465079ac"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-edge-hodge-agent74.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/edge-hodge-agent74.md",
+    "utc": "2026-12-13T13:31:18.580821+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:20 GMT",
+    "bytes": 7167,
+    "sha256": "29f9514db2862fb2abbf525a1f6b324137acca429e85a6a5abc8c57641b0feb8"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-first-block-star-mesh-agent111.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/first-block-star-mesh-agent111.md",
+    "utc": "2026-12-13T13:31:18.585892+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:20 GMT",
+    "bytes": 8302,
+    "sha256": "2b0accd0a2269edfe8d782a9f8e1a43cb16adcea83a6dbdbdb91b1f143a3f6fe"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-hodge-excursion-agent74.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/hodge-excursion-agent74.md",
+    "utc": "2026-12-13T13:31:18.605797+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:20 GMT",
+    "bytes": 11949,
+    "sha256": "7655c5cfc7bad2ac0b89899207d83e10f055793eeda9894793bbb86256938f37"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-recursive-schur-agent13.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/recursive-schur-agent13.md",
+    "utc": "2026-12-13T13:31:18.983174+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:20 GMT",
+    "bytes": 12170,
+    "sha256": "2afa3c0bdf75dbe1ebb465204ddc3526bb1d92ccecce274984e1f19062a7b896"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-schubert-rank-agent13.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/schubert-rank-agent13.md",
+    "utc": "2026-12-13T13:31:19.072696+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "full-archive",
+    "name": "full-archive-two-slot-cloning-agent104.md",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/two-slot-cloning-agent104.md",
+    "utc": "2026-12-13T13:31:19.090578+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:31:20 GMT",
+    "bytes": 7885,
+    "sha256": "21a6f8ced3a07cb729ab2b8001875b26dcd02ee497caee26d3b826c0124f76d4"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-CorridorParity13.lean",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results/CorridorParity13.lean",
+    "utc": "2026-12-13T14:14:59.073627+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:00 GMT",
+    "bytes": 1035,
+    "sha256": "f3423249af72e5f40d01e88621d28c69055c7fe020f2afe3417a4b76f1d37c55"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-BallotBulk74.lean",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/BallotBulk74.lean",
+    "utc": "2026-12-13T14:14:59.074899+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:00 GMT",
+    "bytes": 4005,
+    "sha256": "379ecb3365183bb0ce66d8075c94bea7e6b9de44accbc55bc6acb1bde38d6325"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-BallotJohnson74.lean",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/BallotJohnson74.lean",
+    "utc": "2026-12-13T14:14:59.076478+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:00 GMT",
+    "bytes": 1615,
+    "sha256": "6b4a63fcd63a865874f3a4e97edc518fe39b8903c9295f934e6ac1d1cc0fb15a"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-BallotLinear74.lean",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/BallotLinear74.lean",
+    "utc": "2026-12-13T14:14:59.076682+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:00 GMT",
+    "bytes": 1412,
+    "sha256": "ca55f73bd3538dbd84dea6790e4b0875508ee031eb466d22b8831e3b448df9ff"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-BulkAntisym104.lean",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/BulkAntisym104.lean",
+    "utc": "2026-12-13T14:14:59.626660+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:01 GMT",
+    "bytes": 548,
+    "sha256": "0240c106a2c9e14c76d4f46274a891cea3c5efa85a9b1ac06b11087a61507b4c"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-CrossObstruction13.lean",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/CrossObstruction13.lean",
+    "utc": "2026-12-13T14:14:59.626811+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:01 GMT",
+    "bytes": 819,
+    "sha256": "bfc6512843510adb835d72fd19f8deac45b8cfb2eb2f4870e01b795372d7a5ec"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-LocalInertia74.lean",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/LocalInertia74.lean",
+    "utc": "2026-12-13T14:14:59.629544+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:01 GMT",
+    "bytes": 9273,
+    "sha256": "5a17e0245793405f064b0696c45636c532a6f664f954ce17c0f30126d7a3b583"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-PolyCritical74.lean",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/PolyCritical74.lean",
+    "utc": "2026-12-13T14:14:59.657352+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:01 GMT",
+    "bytes": 8203,
+    "sha256": "e01e2e5354d5b0238bad52ef0a0d1c353ee1f5b51707f16360a67bd661f68f2d"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-ballot_bulk74.py",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/ballot_bulk74.py",
+    "utc": "2026-12-13T14:14:59.994427+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:01 GMT",
+    "bytes": 4773,
+    "sha256": "e1aa0f1b3009a3ba9ffdf48f911ffd402fd0da41b27249f188a1bcf5cbad74b0"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-ballot_rank10_agent13.py",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/ballot_rank10_agent13.py",
+    "utc": "2026-12-13T14:15:00.034759+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:01 GMT",
+    "bytes": 5148,
+    "sha256": "e0e72a01f0b53ad2300dba1f9c7bec45d2c0d68d1ae5609b9f8cafc45c6b7c64"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-ballot_rank89_agent13.py",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/ballot_rank89_agent13.py",
+    "utc": "2026-12-13T14:15:00.036792+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:01 GMT",
+    "bytes": 7583,
+    "sha256": "5f1e960ef772779e305d31443d11f5b3b16f19c4af1f41dc595107e9e0ddc939"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-critical_cuts_witness74.py",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/critical_cuts_witness74.py",
+    "utc": "2026-12-13T14:15:00.111937+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:01 GMT",
+    "bytes": 1329,
+    "sha256": "1817cf47a37f593c4f40564a277712a7bc7da34f257547c171376edf5f8ccc01"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-critical_schur74.py",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/critical_schur74.py",
+    "utc": "2026-12-13T14:15:00.452676+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:02 GMT",
+    "bytes": 5028,
+    "sha256": "45e0ca338c9f943faf2d146ca9484fbb6fe691684f28c78d145f806d3a290b18"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-cube_profile_obstruction104.py",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/cube_profile_obstruction104.py",
+    "utc": "2026-12-13T14:15:00.453294+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:02 GMT",
+    "bytes": 1258,
+    "sha256": "9ae2136581378a78642aaaeacf9160b2f6b5322e0b97460ef6317c42ca97cde7"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-edge_hodge_agent74.py",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/edge_hodge_agent74.py",
+    "utc": "2026-12-13T14:15:00.461665+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:02 GMT",
+    "bytes": 4244,
+    "sha256": "96b58711ee8d5ded98d47300b47d5fe719e64debeeab78dcd7be7a34a536b369"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-hodge_obstruction_agent74.py",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/hodge_obstruction_agent74.py",
+    "utc": "2026-12-13T14:15:00.512928+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:02 GMT",
+    "bytes": 896,
+    "sha256": "fa4f961af5b6eb5c95b70e25f16a1dd5179e5bfa3bb092d59b2eec1f5dfb47d1"
+  },
+  {
+    "batch": "full-code",
+    "name": "full-code-schubert_rank_agent13.py",
+    "url": "https://raw.githubusercontent.com/FlareZ123/sniper/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/sims/schubert_rank_agent13.py",
+    "utc": "2026-12-13T14:15:00.845289+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:15:02 GMT",
+    "bytes": 2810,
+    "sha256": "afaf5a90ef5a9f0a5a04f7c4755e17a18217e127d062bc7c842418554a938abb"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-issue.json",
+    "url": "https://api.github.com/repos/the-omega-institute/trureturing/issues/42485",
+    "utc": "2026-12-13T13:41:25.817599+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:41:28 GMT",
+    "bytes": 5824,
+    "sha256": "cff18d2bd3691ad768aa6da564e5791a9872d30ef29dde31e9512cb57f93b11e"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-comments.json",
+    "url": "https://api.github.com/repos/the-omega-institute/trureturing/issues/42485/comments",
+    "utc": "2026-12-13T13:41:25.819033+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:41:27 GMT",
+    "bytes": 13412,
+    "sha256": "47cba4174a5cb5362ae5965ffc839af839800ad4fa4a7c54b222d7afbb69b28d"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-sniper.json",
+    "url": "https://api.github.com/repos/FlareZ123/sniper/commits?path=problems%2Fdyck-transposition-spectral-gap&until=2026-12-13T13%3A41%3A25Z&per_page=5",
+    "utc": "2026-12-13T13:41:25.819722+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:41:27 GMT",
+    "bytes": 16742,
+    "sha256": "41ee2cb9f37cd913040c8a7d423001a3952b60888be9ffb827b4c9599a7da153"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-author.json",
+    "url": "https://api.github.com/repos/Gabo-Naj/dyck-paths-mixing/commits?until=2026-12-13T13%3A41%3A25Z&per_page=10",
+    "utc": "2026-12-13T13:41:25.820189+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:41:27 GMT",
+    "bytes": 3110,
+    "sha256": "0e46cde7882c4e49ee62c764562631a265fc988354fd17b4958ec9939459028f"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-open-pr.json",
+    "url": "https://api.github.com/repos/FlareZ123/sniper/pulls?state=all&per_page=100",
+    "utc": "2026-12-13T13:41:26.340030+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:41:28 GMT",
+    "bytes": 1532179,
+    "sha256": "cf9f690c8a4ef7e04669efeaa89e3a1eec11eb3989879f35ff3665203b9a0628"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-gabo-pr.json",
+    "url": "https://api.github.com/repos/Gabo-Naj/dyck-paths-mixing/pulls?state=all&per_page=100",
+    "utc": "2026-12-13T13:41:26.368350+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:41:27 GMT",
+    "bytes": 2,
+    "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-arxiv.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Dyck%22+AND+%28all%3A%22transpositions%22+OR+all%3A%22transposition%22+OR+all%3A%22spectral+gap%22%29&sortBy=submittedDate&sortOrder=descending&max_results=50",
+    "utc": "2026-12-13T13:41:26.559312+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:41:28 GMT",
+    "bytes": 18791,
+    "sha256": "c0d816344101abfd38bd3c9e492fdffa7e1fd3f560fba8d233036636b4c26c38"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-authors.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Najmias%22+AND+all%3A%22Tetali%22&sortBy=submittedDate&sortOrder=descending&max_results=20",
+    "utc": "2026-12-13T13:41:26.730420+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:41:28 GMT",
+    "bytes": 2789,
+    "sha256": "a0dc13c87c9ded1da1aa2e928b45a2f5176b63aa360697ff98fdeed0a4bd062b"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-dc.json",
+    "url": "https://api.datacite.org/dois?query=%28%28%22Dyck%22+AND+%28%22gap%22+OR+%22transpositions%22+OR+%22Laplacian%22+OR+%22transposition%22%29%29+OR+%22Najmias%22+OR+%222612.13484%22%29+AND+created%3A%5B2026-12-11+TO+2026-12-14%5D&page%5Bsize%5D=50",
+    "utc": "2026-12-13T13:41:27.206112+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:41:29 GMT",
+    "bytes": 56442,
+    "sha256": "db85642de1bbd443e7cf5a85163b88e6faaeb529009e32fe0178d33dd2b947e2"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-openalex.json",
+    "url": "https://api.openalex.org/works?search=%22Dyck%22+AND+%22transposition%22+AND+%22spectral+gap%22&per_page=25",
+    "utc": "2026-12-13T13:41:27.238061+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:41:29 GMT",
+    "bytes": 437954,
+    "sha256": "561ccc1d20b4874451f8e45068bec1b78ff6abe7c2fae307169cbde6df4a927a"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-mathco.html",
+    "url": "https://arxiv.org/list/math.CO/recent?show=2000",
+    "utc": "2026-12-13T13:41:27.405076+00:00",
+    "error": "Remote end closed connection without response"
+  },
+  {
+    "batch": "lastlast",
+    "name": "fin-mathpr.html",
+    "url": "https://arxiv.org/list/math.PR/recent?show=2000",
+    "utc": "2026-12-13T13:41:28.567351+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 13:41:30 GMT",
+    "bytes": 322426,
+    "sha256": "abe33202faf711d96790d961f795d982f6d6bde8bb26b6a01d86107a1685eabc"
+  },
+  {
+    "batch": "now-source",
+    "name": "now-issue.json",
+    "url": "https://api.github.com/repos/the-omega-institute/trureturing/issues/42485",
+    "utc": "2026-12-13T14:20:14.540087+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:20:16 GMT",
+    "bytes": 5824,
+    "sha256": "cff18d2bd3691ad768aa6da564e5791a9872d30ef29dde31e9512cb57f93b11e"
+  },
+  {
+    "batch": "now-source",
+    "name": "now-sniper.json",
+    "url": "https://api.github.com/repos/FlareZ123/sniper/commits?path=problems%2Fdyck-transposition-spectral-gap&until=2026-12-13T14%3A20%3A14Z&per_page=3",
+    "utc": "2026-12-13T14:20:14.540925+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:20:16 GMT",
+    "bytes": 10046,
+    "sha256": "78a2085d3bec80b6aa53e7101d49ed9281ee47bf19c9953a079f64cea50630e5"
+  },
+  {
+    "batch": "now-source",
+    "name": "now-author.json",
+    "url": "https://api.github.com/repos/Gabo-Naj/dyck-paths-mixing/commits?until=2026-12-13T14%3A20%3A14Z&per_page=3",
+    "utc": "2026-12-13T14:20:14.541585+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:20:16 GMT",
+    "bytes": 3110,
+    "sha256": "0e46cde7882c4e49ee62c764562631a265fc988354fd17b4958ec9939459028f"
+  },
+  {
+    "batch": "now-source",
+    "name": "now-arxiv.xml",
+    "url": "https://export.arxiv.org/api/query?search_query=all%3A%22Dyck%22+AND+%28all%3A%22transpositions%22+OR+all%3A%22transposition%22+OR+all%3A%22spectral+gap%22%29&sortBy=submittedDate&sortOrder=descending&max_results=25",
+    "utc": "2026-12-13T14:20:14.542119+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:20:16 GMT",
+    "bytes": 18791,
+    "sha256": "4fc9dd01bea21ee0cba3701e433f5d05dec34ae2fe12842ff0a5f5210750b403"
+  },
+  {
+    "batch": "now-source",
+    "name": "now-dc.json",
+    "url": "https://api.datacite.org/dois?query=%28%28%22Dyck%22+AND+%28%22gap%22+OR+%22transpositions%22+OR+%22Laplacian%22+OR+%22transposition%22%29%29+OR+%22Najmias%22+OR+%222612.13484%22%29+AND+created%3A%5B2026-12-11+TO+2026-12-14%5D&page%5Bsize%5D=50",
+    "utc": "2026-12-13T14:20:15.132572+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:20:17 GMT",
+    "bytes": 56442,
+    "sha256": "f589e6a3da91e8a65aa4a088cd68c5fe2e4273204229e863d34d1e02fd99224e"
+  },
+  {
+    "batch": "now-source",
+    "name": "now-issue2.json",
+    "url": "https://api.github.com/search/issues?q=%22Najmias%22+%22Tetali%22+in%3Atitle%2Cbody%2Ccomments&per_page=50",
+    "utc": "2026-12-13T14:20:15.159652+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:20:17 GMT",
+    "bytes": 25842,
+    "sha256": "595ae4282744c8ced8c00029666c2f2533e0760e37ba7f25a204be528164604d"
+  },
+  {
+    "batch": "now-source",
+    "name": "now-commit.json",
+    "url": "https://api.github.com/search/commits?q=%222612.13484%22&per_page=50",
+    "utc": "2026-12-13T14:20:15.308829+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:20:17 GMT",
+    "bytes": 55,
+    "sha256": "4af480b8ee5b87b369a76c49bd22c9a783908272ebffbe97898f8ab0f0772a5f"
+  },
+  {
+    "batch": "now-source",
+    "name": "now-openalex.json",
+    "url": "https://api.openalex.org/works?search=%22Dyck%22+AND+%22transposition%22+AND+%22spectral+gap%22&per_page=25",
+    "utc": "2026-12-13T14:20:15.440307+00:00",
+    "status": 200,
+    "date": "Sun, 13 Dec 2026 14:20:17 GMT",
+    "bytes": 437955,
+    "sha256": "e332cb334224dde0a548866ace1561e73aea71587d1a00985f9eb28f121a62ff"
+  }
+]

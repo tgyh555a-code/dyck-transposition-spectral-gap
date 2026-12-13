@@ -1,0 +1,29 @@
+Extracted archive reproduction, 2026-12-13 14:28 UTC
+
+The review archive was extracted to a new temporary directory. The three Python checks passed there, then verify_lean.py created a separate temporary directory and compiled all modules from source.
+
+EXTRACTED certificate.py PASS
+All three full labelled matrices are positive semidefinite.
+
+EXTRACTED crosscheck.py PASS
+Layer, degree, mean and edge checks for 30 parameter pairs: OK
+
+EXTRACTED algebra.py PASS
+All exceptional scalar transitions: OK
+
+Covariance.lean 2 axiom reports OK
+Scalar.lean 3 axiom reports OK
+Boundary.lean 2 axiom reports OK
+AllSteps.lean 2 axiom reports OK
+Coefficients.lean 5 axiom reports OK
+Transfer.lean 2 axiom reports OK
+Stars.lean 2 axiom reports OK
+Induction.lean 4 axiom reports OK
+
+Clean build finished 2026-12-13T14:28:27+00:00
+8 modules and 22 axiom reports passed.
+Scope remains conditional on abstract graph Inputs.
+No unconditional theorem for the concrete Dyck graph is asserted here.
+
+An archive revision with the same Python and Lean source files as this package was extracted. Its complete member list passed SHA256SUMS. The documentation and priority-evidence files were revised afterward, without changing the checked program sources.
+

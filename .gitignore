@@ -1,0 +1,24 @@
+# Lean build products
+*.olean
+*.ilean
+.lake/
+build/
+
+# TeX build products
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local research downloads and environments
+sources/
+.deps/
+.env/
+.venv/

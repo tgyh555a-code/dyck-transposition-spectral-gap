@@ -1,0 +1,48 @@
+Clean build started 2026-12-13T14:42:49+00:00
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Toolchain leanprover/lean4:v4.19.0
+mathlib lake-manifest.json SHA256 5c6421b650bc87a2427a892a39e5522dc44543ca4ac1bd6e9f08d536c044a752
+mathlib lean-toolchain SHA256 55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea
+
+Covariance.lean SHA256 956915172140d15bef49284e1f1025d2a0f3ae57bf5baa59cd6af015e19024a9
+'DyckCovariance.squareCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckCovariance.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Scalar.lean SHA256 5e8acf032255a0a3253b7b750f4ed3e9ced92122b4bfe295ff207b599bdf22ea
+'DyckStep.rankTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.yRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Boundary.lean SHA256 801e59e4a734306bdc65e93e8befd7cdd4cfc67222e5f99aaa294c5158cef045
+'DyckStep.columnThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.columnFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+AllSteps.lean SHA256 f3b7def176610e5a963243a84443b685e0579fd36caa18b0b875681640298036
+'DyckStep.rightRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.allSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Coefficients.lean SHA256 a9bf424da2ee0e3baad07762d2474b527e02772165920982317b6fd6f1c22692
+'DyckStep.splitMeans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.inverseDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.leftCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.meanCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.rightCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Transfer.lean SHA256 d05093c3c1ac2bb4107bddbb392a4e40067b3b8e6c9575320dc0762ecfa5ab05
+'DyckStep.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.oneSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Stars.lean SHA256 822018c676d5b4c1e6d7d7ca692cf73357d7bc38ac407e698216e5f898145196
+'DyckStep.starIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.Stars.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Induction.lean SHA256 1c0480397bf45e3e8658c7143d553d3c8aba1fdd8246009b76dd81ef09d933ae
+'DyckStep.poissonIneq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.fromStars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.twoSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.conditionalInduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Clean build finished 2026-12-13T14:44:25+00:00
+8 modules and 22 axiom reports passed.
+Scope: conditional induction for abstract moments, with Inputs required.
+No unconditional theorem for the concrete Dyck graph is asserted here.

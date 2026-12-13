@@ -1,0 +1,376 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,booktabs,mathtools}
+\ifdefined\DyckChinese
+  \usepackage[UTF8,scheme=plain,fontset=fandol]{ctex}
+  \newcommand{\langpair}[2]{#1}
+\else
+  \usepackage{fontspec}
+  \setmainfont{TeX Gyre Pagella}
+  \newcommand{\langpair}[2]{#2}
+\fi
+\usepackage{xcolor,fancyhdr}
+\definecolor{ink}{HTML}{183853}
+\definecolor{teal}{HTML}{006862}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=ink,unicode]{hyperref}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\color{ink}\langpair{Dyck 路径的换位谱隙}{Transposition gaps on Dyck paths}}
+\fancyhead[R]{\small\color{ink}\langpair{研究草稿}{Research draft}\quad 2026-12-13}
+\fancyfoot[C]{\thepage}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{6pt}
+\setlength{\belowdisplayskip}{6pt}
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\Cov}{Cov}
+\DeclareMathOperator{\gap}{gap}
+\newcommand{\E}{\mathbb E}
+\newcommand{\En}{\mathcal E}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\hd}[1]{\par\medskip{\color{ink}\large\bfseries #1}\par}
+\newcommand{\lead}[1]{\textbf{\color{teal}#1}\quad}
+\newcommand{\refbase}{https://github.com/FlareZ123/sniper/blob/d8f018ba31af7ea051381156943b131a813fe0b8/problems/dyck-transposition-spectral-gap/im-results}
+\begin{document}
+{\LARGE\bfseries\color{ink}
+\langpair{Dyck 路径合法换位图的精确谱隙}{The exact gap for legal transpositions\\[3pt] on Dyck paths}\par}
+{\large\color{teal}\langpair{一种控制首次紧前缀协方差的归纳证明}{An induction controlling covariance with a first tight prefix}\par}
+\smallskip
+
+\langpair{本文给出 Najmias 和 Tetali 在文献 [1] 第 6 节第 (2) 项所提猜想的一份候选证明。
+三个小图用整数矩阵核验。全文尚待独立审阅。}
+{This note proposes a proof of the conjecture in Najmias and Tetali [1], \S6(2).
+Three small graphs are certified by integer arithmetic. The argument awaits independent review.}
+
+\hd{\langpair{1\quad 定理与原题的归约}{1\quad Statement and reduction}}
+\langpair{设整数 $a\ge2,\ r\ge1$。将 $a+2r-2$ 个有标号的位置依序分成大小为 $a$ 的头块和 $r-1$ 个二元组。记 $P_j$ 为头块及其后前 $j$ 组的并。图 $G(a,r)$ 的顶点是满足下式的 $r$ 元子集 $X$。}
+{For integers $a\ge2,\ r\ge1$, arrange $a+2r-2$ labelled slots in a head of size $a$ followed by $r-1$ pairs. Let $P_j$ be the head together with the first $j$ pairs. The vertices of $G(a,r)$ are the $r$-subsets $X$ satisfying}
+\[
+             |X\cap P_j|\ge j+1\qquad(0\le j\le r-1).
+\]
+\langpair{两个顶点的对称差大小为 2 时连边。每条无向边速率为 1。可以把所选位置逐个移到更早的空位，故图连通。用均匀概率测度，记}
+{Join two vertices when their symmetric difference has size two. Every edge has rate one. Moving selected slots into earlier holes connects each vertex to the leftmost one. With uniform probability on the vertices, write}
+\[
+ Lf(X)=\sum_{Y\sim X}(f(X)-f(Y)),\qquad
+ \En(f)=\langle f,Lf\rangle=\frac1{|G|}\sum_{\{X,Y\}\in E(G)}(f(X)-f(Y))^2 .
+\]
+\lead{\langpair{定理}{Theorem}}
+\langpair{对所有上述参数，有}{For all these parameters,}
+\[
+ \boxed{\displaystyle\gap G(a,r)=\min_{\Var f>0}\frac{\En(f)}{\Var f}=a+r-1=:\tau.}
+\]
+\langpair{$r=1$ 时图为完全图 $K_a$。若 $r\ge2$，由倒数第二个前缀约束，最后一对至多选一个。取两位置占用指标之差。恰选一个时，对调产生系数 2，把它移入更早的 $a+r-3$ 个空位各产生系数 1。均未选时由对称性抵消。故这是特征值 $\tau$ 的非零特征函数。下文证明下界。}
+{For $r=1$ we have $K_a$. For $r\ge2$ the penultimate constraint allows at most one selected slot in the last pair. Take the difference of their indicators. When one is selected, swapping the pair contributes a factor two and moving it to any of the $a+r-3$ earlier holes contributes one each. When neither is selected the terms cancel by symmetry. This gives a nonzero eigenfunction at $\tau$. It remains to prove the lower bound.}
+
+\lead{\langpair{推论}{Corollary}}
+\langpair{删去半长为 $n\ge2$ 的 Dyck 词开头的上步和末尾的下步，以余下上步为所选位置。原词长为 $2j+3$ 的奇前缀恰给出上述约束，偶前缀的非负性由前一奇前缀的高度至少为 1 推出。首尾位置无法参与合法的异字母换位。故原图同构于 $G(2,n-1)$，从而}
+{Delete the forced first up-step and final down-step from a Dyck word of semilength $n\ge2$ and select the remaining up-steps. Its odd prefixes of length $2j+3$ give exactly the constraints above. Every even prefix is nonnegative because the preceding odd height is at least one. Neither forced slot participates in any legal exchange of unlike letters. Thus the original graph is $G(2,n-1)$ and}
+\[
+      \gap(L_n)=n,\qquad
+      \gap(P_n)=n/\tbinom{2n}{2}=1/(2n-1).
+\]
+\langpair{后一式指均匀提议无序位置对、非法时原地停留的链的庞加莱谱隙。}
+{The second formula is the Poincar\'e gap for uniform unordered proposals with rejection.}
+
+\hd{\langpair{为何加强归纳命题}{Why strengthen the induction?}}
+\langpair{文献 [1] 已证明 $n\ge3$ 时的下界 $(n+6)/3$ 和上界 $n$。要证明上界取等，困难在于固定一个位置后，两层之间的边在一侧分布不均。直接用两个子图的谱隙只能控制层内波动。我们另外控制函数与跨层度数的协方差，利用首次取等的前缀把这个量传给两个子图。这样，任意大的图只需验证同一条标量不等式。}
+{Reference [1] bounds the gap between $(n+6)/3$ and $n$ for $n\ge3$. The difficulty in attaining the upper bound is that after fixing one slot, the cross edges are unevenly distributed on one side. The two smaller gaps control variation within each layer. We additionally control covariance with the cross degree. The first tight prefix lets us propagate this quantity to both children and reduces the induction at arbitrarily large sizes to one scalar inequality.}
+
+\clearpage
+\hd{\langpair{2\quad 首次紧前缀和分层}{2\quad The first tight prefix and the two layers}}
+\langpair{在头块任选 $a-2$ 个位置组成集合 $O$。最后一个前缀总是取等，故可以定义}
+{Mark any $a-2$ head slots as a set $O$. The final prefix is tight, so we may define}
+\[
+ q(X)=\min\{j:|X\cap P_j|=j+1\},\qquad
+ h(X)=a-2+\one_{\{X\cap O\ne\varnothing\}}(1+q(X)).
+ \tag{1}
+\]
+\langpair{先按头块中某一位置 $u$ 缺席或出现划分，记这两层为 $A,B$。对 $a\ge2,\ r\ge2$，有}
+{First partition according to the absence or presence of a head slot $u$, giving layers $A,B$ respectively. For $a\ge2,\ r\ge2$,}
+\[
+ A=G(a-1,r),\qquad B=G(a+1,r-1).
+\]
+\langpair{在 $B$ 中删掉 $u$ 后将原第一对与剩下头块合并。允许 $G(1,r)$ 按字面定义，此时唯一头位必选。由此可得}
+{In $B$ remove $u$ and merge the first pair into the remaining head. Allow $G(1,r)$ with its unique head slot forced. Consequently}
+\[
+ W(a,r)=|G(a,r)|=\binom{a+2r-2}{r}-\binom{a+2r-2}{r-2}
+         =\frac{a}{a+2r}\binom{a+2r}{r}.
+ \tag{2}
+\]
+\langpair{事实上右侧满足上述两层之和的递推（帕斯卡恒等式），且 $W(a,1)=a$ 和 $W(1,r)=W(2,r-1)$（$r\ge2$），故先对 $r$ 后对 $a$ 归纳即可。}
+{Indeed Pascal's identity gives the two-layer recurrence on the right, with $W(a,1)=a$ and $W(1,r)=W(2,r-1)$ for $r\ge2$. Induct first on $r$, then on $a$.}
+
+\lead{\langpair{跨层度数}{Cross degrees}}
+\langpair{每个 $A$ 顶点可以把任一所选位置移入 $u$，度数为 $r$。在 $B$ 中，把 $u$ 移出时，目的地必须且只须在原图的 $P_q$ 内。故度数为 $a+q-1\le \tau-1$。在合并后的头块中以原来的其余 $a-1$ 位为标记，这个度数恰为 $h_B$。若这些位置全空，则原 $q=0$，否则原 $q=1+q_B$。反过来把 $G(a,r)$ 看作 $G(a-1,r+1)$ 的出现层，对任意 $a\ge3$ 双计跨边得}
+{Every vertex of $A$ can move any selected slot to $u$, giving degree $r$. In $B$ one may replace $u$ by a hole precisely in the original $P_q$. This gives degree $a+q-1\le\tau-1$. Mark the $a-1$ remaining original head slots in the merged head. The degree is exactly $h_B$. If all those slots are empty the original $q$ is zero, and otherwise it is $1+q_B$. Conversely, realize $G(a,r)$ as the presence layer in $G(a-1,r+1)$. Counting cross edges for $a\ge3$ yields}
+\[
+ \mu(a,r)=\E h=(r+1)\frac{W(a-2,r+1)}{W(a,r)}
+        =\frac{(a-2)(a+r)}a .
+ \tag{3}
+\]
+\langpair{$a=2$ 时 $h=0$ 也满足此公式。现在对 $a\ge3$ 专取 $u\in O$，在 $A$ 中标记 $O\setminus\{u\}$，在 $B$ 中仍如上标记。由 (1) 和上述两种 $q$ 的情形得到关键兼容性}
+{For $a=2$ this also holds since $h=0$. Now for $a\ge3$ take $u\in O$. Mark $O\setminus\{u\}$ in $A$ and use the marks just described in $B$. Formula (1) and the two cases for $q$ give the useful compatibility}
+\[
+                    h|_A=1+h_A,\qquad h|_B=h_B.                 \tag{4}
+\]
+
+\lead{\langpair{星形分解 [2,3]}{Star decomposition [2,3]}}
+\langpair{每个 $B$ 顶点在 $A$ 中的邻点构成团，每条 $A$ 内边只属于一个这样的团。公共 $B$ 邻点就是两端所选集合的交加上 $u$。对一个度数为 $l$ 的星，设中心值为 $v$，叶值为 $t_i$，则}
+{The neighbors in $A$ of any vertex in $B$ form a clique. Each edge in $A$ belongs to exactly one such clique, since the common neighbor is the intersection of the two sets with $u$ added. For a star of degree $l$, center value $v$ and leaf values $t_i$,}
+\[
+ \sum_i(t_i-v)^2=\frac1l\sum_{i<j}(t_i-t_j)^2+
+                       \frac1l\left(\sum_i(t_i-v)\right)^2. \tag{5}
+\]
+\langpair{故各星第一项之和至少为 $A$ 内未归一化能量的 $1/(\tau-1)$。}
+{The first terms thus sum to at least $1/(\tau-1)$ times the unnormalized energy in $A$.}
+
+\clearpage
+\hd{\langpair{3\quad 同时归纳能量与协方差}{3\quad Inducting on energy and covariance together}}
+\langpair{记 $J=\En-\tau\Var$，每个子图的 $J$ 都用它自己的阈值。我们加强待证的 $J\ge0$，在需要时同时证明对任意实函数 $f$ 和任意标记集均有}
+{Write $J=\En-\tau\Var$, using each graph's own threshold. Alongside $J\ge0$, we will prove, wherever needed, the following bound for every real $f$ and every choice of marks.}
+\[
+ \Cov(f,h)^2\le C(a,r)y(a,r)J(f),\qquad
+ C(a,r)=\frac{(a-2)^2(a+r)r}{a^2(a+r-1)}.                    \tag{6}
+\]
+\langpair{当 $a=2$ 时取 $y=0$。以下设 $a\ge3,\ r\ge3$，并假定两子图有上述界且 $0\le y_B<1$。用 $p,w$ 表示两层的概率。令}
+{Put $y=0$ at $a=2$. Take $a\ge3,\ r\ge3$ and suppose the two children have these bounds with $0\le y_B<1$. Denote the two layer probabilities by $p,w$. Set}
+\[
+ \begin{gathered}
+ H=\mu(a+1,r-1),\quad G=1+\mu(a-1,r),\quad
+ p=\frac H{H+r},\quad w=1-p,\quad u_0=pw(G-H),\\
+ x=\Cov_A(f,h_A),\quad z=\Cov_B(f,h_B),\quad d=\E_A f-\E_B f.
+ \end{gathered}
+\]
+\langpair{由 $pr=wH$ 和 (4) 可得 $\Cov(f,h)=p x+w z+u_0d$。在 (5) 的第二项中，所有星的叶值减中心值的总和是 $|B|(Hd-z)$，总度数为 $|B|H$。用加权柯西不等式，再用全方差公式，得到}
+{We have $pr=wH$ and by (4), $\Cov(f,h)=p x+w z+u_0d$. In the second terms of (5), all leaf-minus-center differences sum to $|B|(Hd-z)$ and the degrees sum to $|B|H$. Weighted Cauchy--Schwarz and the total variance formula give}
+\[
+\begin{aligned}
+ J(f)&\ge p\left(\frac{\tau}{\tau-1}\En_A(f)-\tau\Var_A(f)\right)
+        +wJ_B(f)+\frac wH(Hd-z)^2-\tau pwd^2\\
+ &=p\frac{\tau}{\tau-1}J_A(f)
+   +w\left(J_B(f)-\frac{z^2}{C_B}\right)+wb(d-z/b)^2,\\
+ b&=H-\tau p=\frac{(a-1)^2(a+r)(r-1)}{a(a+1)(a+2r-1)}>0,\qquad
+ \frac1b-\frac1H=\frac1{C_B}.
+\end{aligned}\tag{7}
+\]
+\langpair{这里 $A,B$ 的阈值分别为 $\tau-1,\tau$，$C_B=C(a+1,r-1)$。中项至少为 $w(1-y_B)J_B$，故 $J\ge0$。保留首项的因子 $\tau/(\tau-1)$ 至关重要。把协方差写成 $px+(w+u_0/b)z+u_0(d-z/b)$，再用柯西不等式，(6) 所需的 $Cy$ 可以取为}
+{Here the thresholds in $A,B$ are $\tau-1,\tau$, and $C_B=C(a+1,r-1)$. The middle term is at least $w(1-y_B)J_B$, so $J\ge0$. We retain the full factor $\tau/(\tau-1)$. Write the covariance as $px+(w+u_0/b)z+u_0(d-z/b)$. Another Cauchy--Schwarz inequality gives (6) with $Cy$ equal to}
+\[
+ p\frac{\tau-1}{\tau}C_A y_A+\frac{(w+u_0/b)^2 C_B y_B}{w(1-y_B)}
+                 +\frac{u_0^2}{wb}.
+\]
+\langpair{除以 $C(a,r)$ 并化简，故只须}{Dividing by $C(a,r)$ and simplifying, it suffices that}
+\[
+ y(a,r)\ \ge\ F_{a,r}(y_A,y_B):=\alpha y_A+\beta+
+                     \delta\frac{y_B}{1-y_B},                    \tag{8}
+\]
+\[
+ \begin{gathered}
+ \alpha=\frac{a(a-3)^2(a+r-1)}{(a-2)^2(a-1)(a+2r-1)},\qquad
+ \beta=\frac{4(a+r-1)}{(a-2)^2(a-1)^2(r-1)},\\
+ \delta=\frac{a(a+1)(ar-a-3r+1)^2}{(a-2)^2(a-1)^2(r-1)(a+2r-1)} .
+ \end{gathered}
+\]
+\langpair{只要求右子图的 $y_B<1$。它的头块大小至少为 4。}
+{Only the right child needs $y_B<1$. Its head size is at least four.}
+
+\langpair{具体地，把 (7) 的三项下界记为 $e_1,e_2,e_3$。上面协方差的三部分的平方分别不超过 $k_i e_i$，其中 $k_i$ 为 $Cy$ 表达式的对应项。故总平方至多为 $(\sum k_i)(\sum e_i)$。有零项时同样成立。}
+{Explicitly, let $e_1,e_2,e_3$ be the three lower bounds from (7). The squares of the three covariance summands are at most $k_i e_i$, with $k_i$ the corresponding terms in the displayed expression for $Cy$. Thus the total square is at most $(\sum k_i)(\sum e_i)$, including when a term vanishes.}
+
+\clearpage
+\hd{\langpair{4\quad 对所有参数验证递推界}{4\quad Verifying the bound for all parameters}}
+\langpair{对 $a\ge5, r\ge2$，以及 $a=4,r\ge3$，先取下式，再替换三个值。}
+{For $a\ge5,r\ge2$ and for $a=4,r\ge3$ use the following formula, with three overrides.}
+\[
+ Y(a,r)=\frac{2(a+r+1)}{r(a-1)(a-2)},\qquad y(a,r)=Y(a,r)
+ \quad\langpair{\text{（下列除外）}}{\text{except for}}
+\]
+\[
+ y(4,4)=\frac{561}{1000},\qquad y(4,5)=\frac{17}{25},\qquad
+ y(4,6)=\frac{16}{25}.                                      \tag{9}
+\]
+\langpair{这些值均在 $(0,1)$ 中，因为 $Y$ 随两变量分别递减且 $Y(5,2)=2/3,\ Y(4,3)=8/9$。取 $y(3,3)=3$，当 $r\ge4$ 时取 $y(3,r)=F_{3,r}(0,y(4,r-1))$。基例 $(3,3),(4,3),(4,4)$ 及第 2 秩留到下一节。}
+{All these values lie in $(0,1)$ since $Y$ decreases in each variable and $Y(5,2)=2/3,\ Y(4,3)=8/9$. Set $y(3,3)=3$ and $y(3,r)=F_{3,r}(0,y(4,r-1))$ for $r\ge4$. Section 5 treats $(3,3),(4,3),(4,4)$ and rank two directly.}
+
+\lead{\langpair{当 $a\ge5,\ r\ge3$}{For $a\ge5,\ r\ge3$}}
+\langpair{记 $s=a-5$。直接通分得}{Put $s=a-5$. Clearing denominators gives}
+\[
+ \begin{aligned}
+ &Y(a,r)-F_{a,r}(Y(a-1,r),Y(a+1,r-1))\\
+ &\qquad=\frac{4P}{r(a-2)^3(a-1)(a+2r-1)(a^2r-a^2-ar-a-2r-2)},\\
+ P&=s^3(r^2+r-2)+s^2(14r^2+10r-30)\\
+ &\qquad +s(63r^2+21r-152)+82r^2-24r-256.
+ \end{aligned}
+\]
+\langpair{各系数均正，最后一个分母因子为 $(r-1)a(a-1)(1-Y(a+1,r-1))$。左子图的覆盖值若更小仍可用此式，只有 $(a,r)=(5,5),(5,6)$ 需要另验。}
+{Every coefficient in $s$ is positive. The last denominator factor equals $(r-1)a(a-1)(1-Y(a+1,r-1))$. A smaller left input is harmless. The only larger inputs arise at $(a,r)=(5,5),(5,6)$.}
+
+\lead{\langpair{当 $a=4,\ r\ge8$}{For $a=4,\ r\ge8$}}
+\langpair{此时 $y(3,r)=(r-2)(2r+5)/((r+1)(2r-7))$。再通分得}
+{Here $y(3,r)=(r-2)(2r+5)/((r+1)(2r-7))$. Another subtraction gives}
+\[
+ Y(4,r)-F_{4,r}(y(3,r),Y(5,r-1))
+   =\frac{26r^4-135r^3-351r^2+677r+1155}{3r(r+1)(2r-7)(2r+3)(5r-11)}.
+\]
+\langpair{令 $v=r-8$，分子为 $26v^4+697v^3+6393v^2+22389v+21483>0$。}
+{For $v=r-8$ the numerator is $26v^4+697v^3+6393v^2+22389v+21483>0$.}
+
+\lead{\langpair{剩余过渡}{Remaining transitions}}
+\langpair{表中 $F_{a,r}$ 均代入实际指定的两个子图界。}
+{Each $F_{a,r}$ below uses the assigned bounds of both children.}
+\begin{center}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{cccccc}
+\toprule
+$r$ & $y(3,r)$ & $F_{4,r}$ & $y(4,r)$ & $F_{5,r}$ & $y(5,r)$\\
+\midrule
+5 & $1817/878$ & $81167/119847$ & $17/25$ & $723/2030$ & $11/30$\\
+6 & $55/28$ & $5039/7980$ & $16/25$ & $113/342$ & $1/3$\\
+7 & $31/18$ & $260/459$ & $4/7$ & $7949/26649$ & $13/42$\\
+\bottomrule
+\end{tabular}
+\end{center}
+\langpair{两个 $F$ 列都小于右邻列。这就核对了所有要使用 (8) 的参数。}
+{Both $F$ columns are below the bounds immediately to their right. This exhausts the required instances of (8).}
+
+\clearpage
+\hd{\langpair{5\quad 起始情形与三个整数证书}{5\quad Initial cases and three integer certificates}}
+\lead{\langpair{第 2 秩的能量界}{Energy at rank two}}
+\langpair{此图从所有 $N=a+2$ 个位置的二元子集换位图删去末对这一顶点得到。全图的拉普拉斯为 $2(N-1)I-M^TM$，其中 $M$ 为点与二元子集的关联矩阵。由于 $MM^T=(N-2)I+\one\one^T$，全图谱隙为 $N$。将均值为零的函数在所删顶点处补零，未归一化能量至多增加其平方和，故所需下界为 $N-1=a+1$。}
+{The graph is the exchange graph of all two-subsets on $N=a+2$ slots with the last pair deleted as a vertex. The full Laplacian is $2(N-1)I-M^TM$ for the point versus two-subset incidence matrix $M$. Since $MM^T=(N-2)I+\one\one^T$, the full gap is $N$. Extending a centered function by zero at the deleted vertex adds at most its squared norm to the counting energy, giving the required bound $N-1=a+1$.}
+
+\lead{\langpair{第 2 秩的协方差界}{Covariance at rank two}}
+\langpair{只需 $a\ge5$。用 $O,S,T$ 分别代表标记头位、其余两个头位和尾对。按 $OT,ST,OO,OS,SS$ 排序，各类大小 $m$ 和观测值为}
+{Only $a\ge5$ is needed. Write $O,S,T$ for the marked slots, the two other head slots and the tail pair. In the order $OT,ST,OO,OS,SS$ the sizes $m$ and values of $h$ are}
+\[
+ m=(2a-4,4,(a-3)(a-2)/2,2a-4,1),\qquad
+ h=(a-1,a-2,a,a,a-2)^T .
+\]
+\langpair{对各类上常值的函数，从一组移往另一组的速率为所选个数乘目的组的空位数。由此得到矩阵 $L_*$。以下列向量 $g$ 直接验证 $(L_*-(a+1)I)g=h-\mu\one$。}
+{On cell-constant functions the rate between groups is the source count times the destination vacancy count. This gives $L_*$ below. Direct multiplication verifies $(L_*-(a+1)I)g=h-\mu\one$.}
+\[
+ L_*=\begin{pmatrix}
+ a+1&-2&3-a&-2&0\\
+ 2-a&2a-3&0&2-a&-1\\
+ -4&0&8&-4&0\\
+ -2&-2&3-a&a+2&-1\\
+ 0&-4&0&4-2a&2a
+ \end{pmatrix},\quad
+ g=\begin{pmatrix}
+ -\tfrac{a^2-4a-16}{2a(a-2)}\\[3pt]
+ -\tfrac{a+8}{2a}\\[3pt]
+ \tfrac{2(a^2+6a+4)}{a(a-2)(a+1)}\\[3pt]
+ -\tfrac{2(a^2-5a-4)}{a(a-2)(a+1)}\\[3pt]
+ -\tfrac{4(2a+1)}{a(a+1)}
+ \end{pmatrix}.
+\]
+\langpair{提升到全图，$g$ 的均值为零，故半正定型 $J$ 的极化满足 $J(f,g)=\Cov(f,h)$，对任意 $f$ 可用柯西不等式。由 $m$ 加权求和得}
+{Lift $g$ to the full graph. It has mean zero, hence the polarized positive semidefinite form satisfies $J(f,g)=\Cov(f,h)$ for arbitrary $f$. Apply Cauchy--Schwarz. Summing with the weights $m$ gives}
+\[
+ \frac{J(g)}{C(a,2)}=\frac{a^3+a^2+32a+24}{(a-2)^2(a+2)(a+3)}
+          \le Y(a,2).
+\]
+\langpair{差的正分母为 $(a-2)^2(a-1)(a+2)(a+3)$，分子为 $2(3s^3+32s^2+87s+4)$，其中 $s=a-5$。}
+{The difference has denominator $(a-2)^2(a-1)(a+2)(a+3)$ and numerator $2(3s^3+32s^2+87s+4)$ for $s=a-5$.}
+
+\lead{\langpair{直接核验}{Direct certificates}}
+\langpair{对下列三个图，令 $W=|G|$，$v=a(h-\mu\one)$，$m/d=a^2Cy$ 为最简正分数。对完整标号顶点矩阵做精确对称消元，所得正、零、负惯性指数如下。}
+{For the three graphs below put $W=|G|$, $v=a(h-\mu\one)$ and $m/d=a^2Cy$ in lowest terms. Exact symmetric elimination on the full labelled matrices gives the indicated positive, zero and negative indices.}
+\[
+ K=m\{W(L-\tau I)+\tau\one\one^T\}-dvv^T,\qquad
+ f^TKf=d\,a^2W^2\big(CyJ(f)-\Cov(f,h)^2\big).                 \tag{10}
+\]
+\begin{center}
+\begin{tabular}{cccc}
+\toprule
+$(a,r)$ & $W$ & $y$ & $(+,0,-)$\\ \midrule
+$(3,3)$ & 28 & $3$ & $(26,2,0)$\\
+$(4,3)$ & 48 & $8/9$ & $(46,2,0)$\\
+$(4,4)$ & 165 & $561/1000$ & $(163,2,0)$\\ \bottomrule
+\end{tabular}
+\end{center}
+\langpair{因此两项归纳结论都成立。附录给出完整的复算算法。}
+{Thus both inductive bounds hold. The appendix gives the full reproduction algorithm.}
+
+\clearpage
+\hd{\langpair{6\quad 两个头位的情形与归纳闭合}{6\quad Two head slots and completion of the induction}}
+\langpair{下述两头位引理来自 [4]。这里用二次型的一个超平面直接证明它。设 $r\ge3$，并假定}
+{The two-slot lemma below is due to [4]. We give a direct proof on a hyperplane of the quadratic form. Let $r\ge3$ and suppose}
+\[
+               \gap G(2,r-1)\ge r,\qquad \gap G(3,r-1)\ge r+1.
+\]
+\langpair{令 $\lambda=r+1$。按头两位对调分成对称和反对称函数，两部分关于内积及能量均正交。反对称函数在两个头位全选时为零。在恰选其一的层中，头位对调贡献 2，将其余 $r-1$ 个所选位置之一移到另一头位各贡献 1，其余边的能量非负。故该部分谱隙至少为 $\lambda$。}
+{Set $\lambda=r+1$. Decompose under the head swap into symmetric and antisymmetric functions, orthogonal for both norm and energy. Antisymmetric functions vanish when both slots are selected. When just one is selected, the swap contributes two and the $r-1$ moves of another selected slot to the vacant head slot contribute one each. All remaining energy is nonnegative. This sector has gap at least $\lambda$.}
+
+\langpair{对称部分中，恰选一个头位的层由两份 $A=G(2,r-1)$ 组成，函数值相同。均选层记为 $B$。固定第一个头位已选，就得到一份 $A$ 与 $B$ 的合图 $G(3,r-1)$。以下使用计数内积，$E_A,E_B$ 表示未归一化能量，$X$ 为单份 $A$ 与 $B$ 间的跨边能量。定义}
+{In the symmetric sector the layer with one selected head slot consists of two copies of $A=G(2,r-1)$ carrying identical values. Write $B$ for the layer with both. Fixing the first slot selected gives one copy of $A$ together with $B$, namely $G(3,r-1)$. Use counting norms and energies $E_A,E_B$ here. Let $X$ denote the cross energy for one copy. Put}
+\[
+ R=E_A-\lambda\|f_A\|^2+X,\qquad
+ Q=R+E_B-\lambda\|f_B\|^2.
+\]
+\langpair{则 $Q$ 为固定头位后图的平移型，原图对称部分的平移型为 $Q+R$，因为两份 $A$ 之间的对调边能量为零。令 $e=(\one_A,0)$。每个 $A$ 顶点有 $r-1$ 条跨边，故}
+{Thus $Q$ is the shifted form for the contracted graph, and the original symmetric shifted form is $Q+R$ since the swap edges between copies have zero energy. Write $e=(\one_A,0)$. Each vertex of $A$ has $r-1$ cross edges, so}
+\[
+                 Q(e)=R(e)=(r-1-\lambda)|A|=-2|A|<0.
+\]
+\langpair{在超平面 $Q(f,e)=0$ 上有 $Q(f)\ge0$。否则 $f,e$ 张成二维负定空间，必与均值零空间非平凡相交，和第二个假设矛盾。又 $R(f,e)=Q(f,e)=0$，故 $R(f)$ 是 $R(f+te)$ 对实数 $t$ 的最大值。选 $t$ 使 $A$ 层均值为零。对合图 $G(3,r-1)$ 按第二个头位分层，用 (5)，星的度数至多 $r$，得}
+{On the hyperplane $Q(f,e)=0$ we have $Q(f)\ge0$. Otherwise $f,e$ span a negative definite plane meeting the mean-zero subspace nontrivially, contrary to the second hypothesis. Also $R(f,e)=Q(f,e)=0$, so $R(f)$ maximizes $R(f+te)$ over real $t$. Choose $t$ centering the $A$ layer. Apply (5) to $G(3,r-1)$ split at the second head slot. The star degrees are at most $r$, so}
+\[
+ R(f)\ge R(g)\ge (1+1/r)E_A(g)-\lambda\|g_A\|^2\ge0 ,
+ \qquad g=f+te .
+\]
+\langpair{末步用第一个假设。因此 $Q+R$ 在同一超平面上非负，至多有一个负方向。常值函数已给出负方向，故所有与常值正交的函数达到所需下界。}
+{The last step uses the first hypothesis. Thus $Q+R$ is nonnegative on that hyperplane and has at most one negative direction. Constants already give one negative eigenvector. All orthogonal directions satisfy the claimed gap bound.}
+
+\lead{\langpair{归纳顺序}{Order of induction}}
+\langpair{第 1、2 秩已证。对每个 $r\ge3$，先由本节用上一秩得 $a=2$。然后按 $a=3,4,\ldots$ 归纳。第 5 节的三项直接核验优先，其余用第 3、4 节。此时 $A$ 的头块更小，$B$ 的秩更低。若 $B$ 的秩为 2，只有 $a\ge5$ 的父图会使用递推，所以第 2 秩的协方差条件足够。至此没有未证明的归纳前提。结合第 1 节的上界即得定理。}
+{Ranks one and two are established. At each rank $r\ge3$, first obtain $a=2$ by this section from the previous rank. Then proceed in order $a=3,4,\ldots$. Use the three direct certificates of Section 5 where specified and Sections 3--4 elsewhere. Layer $A$ has smaller head size and $B$ has lower rank. When $B$ has rank two, only parents with $a\ge5$ use the recursion, so the rank-two covariance bound suffices. This completes the induction and, with Section 1, the proof.}
+\hfill$\square$
+
+\clearpage
+\hd{\langpair{附录\quad 有限证书的复算}{Appendix\quad Reproducing the finite certificates}}
+\langpair{下列算法给出第 5 节表格的全部计算。位置从 0 编号，标记前 $a-2$ 位。其他标记选择由置换等价。对每行参数按字典序列出所有 $0\le x_0<\cdots<x_{r-1}<a+2r-2$ 且 $x_j<a+2j$ 的元组。若对称差的大小为 2，则 $L_{ij}=-1$，其他非对角元为 0，最后令各行和为 0。由 (1)、(3)、(10) 建立 $K$。}
+{Here is the entire computation for the table in Section 5. Number slots from zero and mark the first $a-2$. Other markings are equivalent by permutation. For each row list in lexicographic order all tuples $0\le x_0<\cdots<x_{r-1}<a+2r-2$ satisfying $x_j<a+2j$. Set $L_{ij}=-1$ for symmetric difference of size two, zero on all other off-diagonal entries, then choose the diagonal for zero row sums. Form $K$ by (1), (3), (10).}
+
+\begin{small}
+\begin{verbatim}
+previous = 1
+for i in 0,...,W-1:
+    p = K[i,i]
+    require p >= 0
+    if p == 0:
+        require K[i,j] == 0 for all j > i
+        count one zero and continue
+    count one positive
+    for i < j <= k < W:
+        t = p*K[j,k] - K[i,j]*K[i,k]
+        require previous divides t
+        K[j,k] = t / previous
+    previous = p
+\end{verbatim}
+\end{small}
+
+\langpair{只读写上三角。每个正主元步骤留下的是舒尔补乘以正数 $p/\mathrm{previous}$，故保持余下的惯性指数。零主元时整条余行必须为零，直接删去。这一算法只需要整数算术。}
+{Only the upper triangle is used. Each positive step leaves the Schur complement times the positive number $p/\mathrm{previous}$, preserving the remaining inertia. A zero pivot requires the entire residual row to vanish and can then be dropped. Only integer arithmetic is required.}
+
+\langpair{\texttt{certificate.py} 直接执行上述算法。\texttt{algebra.py} 用符号恒等式复算第 3 至 5 节的代数。\texttt{crosscheck.py} 用另一套占用数矩阵和小参数枚举交叉检查。这些检验没有将全文形式化。}
+{\texttt{certificate.py} implements the algorithm above. \texttt{algebra.py} checks the symbolic identities in Sections 3--5. \texttt{crosscheck.py} gives additional checks by occupancy matrices and small-parameter enumeration. The argument has not been fully formalized.}
+
+\hd{\langpair{来源与方法说明}{Sources and attribution}}
+\langpair{[2--5] 为同一个公开仓库的研究笔记。本文沿用其中的广义图、星形分解和两槽引理，并在文中重证所需结果。本文提出的关键步骤是同时传递 (6) 和能量界，由 (4)、(7) 导出标量递推 (8)，再用 (9) 及三个有限证书闭合。本文不作优先权声明。}
+{Items [2--5] are public research notes from the same repository. We use their graph family, star decomposition and two-slot lemma, rederiving the needed facts here. The proposed step is to propagate (6) alongside the gap, derive (8) from (4) and (7), and close it by (9) and three finite certificates. No priority claim is made.}
+
+\small
+[1] G. Najmias and P. Tetali, \href{https://arxiv.org/abs/2612.13484v1}{\emph{Mixing Time of a Random Transpositions Chain on Dyck Paths}}, 2026, Theorem 1.2 and \S6(2).
+
+[2] FlareZ123/sniper, Agent 13, \href{\refbase/deletion-contraction-agent13.md}{\emph{One-slot deletion--contraction, exact mean criterion, and a cross-only obstruction}}, 2026-12-12.
+
+[3] FlareZ123/sniper, Agent 111, \href{\refbase/first-block-star-mesh-agent111.md}{\emph{First-block star-mesh reduction}}.
+
+[4] FlareZ123/sniper, Agent 104, \href{\refbase/two-slot-cloning-agent104.md}{\emph{Two-slot cloning}}, 2026-12-12.
+
+[5] FlareZ123/sniper, Agents 74 and 104, \href{\refbase/ballot-bulk-gap-agent74.md}{\emph{Ballot graphs}} and
+\href{\refbase/bulk-antisymmetry-agent104.md}{\emph{Exact first-return potential and linear bulk-antisymmetric spectral margin}}.
+\end{document}
+
