@@ -1,0 +1,223 @@
+Clean build started 2026-12-14T08:23:02+00:00
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Toolchain leanprover/lean4:v4.19.0
+mathlib lake-manifest.json SHA256 5c6421b650bc87a2427a892a39e5522dc44543ca4ac1bd6e9f08d536c044a752
+mathlib lean-toolchain SHA256 55e97be96000b5e9e290c9e74482e5e317861499a5540353ce845471bded8cea
+
+Covariance.lean SHA256 956915172140d15bef49284e1f1025d2a0f3ae57bf5baa59cd6af015e19024a9
+'DyckCovariance.squareCompletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckCovariance.propagate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Scalar.lean SHA256 5e8acf032255a0a3253b7b750f4ed3e9ced92122b4bfe295ff207b599bdf22ea
+'DyckStep.rankTwo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.yRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.bulk' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Boundary.lean SHA256 801e59e4a734306bdc65e93e8befd7cdd4cfc67222e5f99aaa294c5158cef045
+'DyckStep.columnThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.columnFour' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+AllSteps.lean SHA256 f3b7def176610e5a963243a84443b685e0579fd36caa18b0b875681640298036
+'DyckStep.rightRange' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.allSteps' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Coefficients.lean SHA256 a9bf424da2ee0e3baad07762d2474b527e02772165920982317b6fd6f1c22692
+'DyckStep.splitMeans' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.inverseDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.leftCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.meanCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.rightCoeff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Transfer.lean SHA256 d05093c3c1ac2bb4107bddbb392a4e40067b3b8e6c9575320dc0762ecfa5ab05
+'DyckStep.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.oneSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Stars.lean SHA256 2123dcc859eb6bba23413a45f3068755bcab33cbd262a081e290b53714491ab0
+'DyckStep.starIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.Stars.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Induction.lean SHA256 1c0480397bf45e3e8658c7143d553d3c8aba1fdd8246009b76dd81ef09d933ae
+'DyckStep.poissonIneq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.fromStars' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.twoSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckStep.conditionalInduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+ConcreteGraph.lean SHA256 5b965571a49aee3dea642eb23c4a40d85d9ad536ae824d886546dcd6f0cf1365
+'DyckGraph.adj_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.leftmost_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.leftmost_isVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.nonemptyVertex' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Layers.lean SHA256 5dae3ffd1b7be6be7469275e705935c9ef96dc580a5414f2e8d2908ea3f5bcc2
+'DyckGraph.layerEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.card_layers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.adj_absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.adj_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Potential.lean SHA256 e97d1a4bd64e70932f15b3105954b3d9018b2a1f63a568ca799a82e4c0594968
+'DyckGraph.potential_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.potential_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.potential_absent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.potential_present' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Incidence.lean SHA256 0bb366a8e0e5254654fd715db616c4299a28ce9cde7c2454c99aed648458fbf1
+'DyckGraph.leaves_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.cross_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.exists_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.centers_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Counting.lean SHA256 4f3822f5ab5849f2a0221f37f89658bdd2a8aea0bab1a3e61c9522f7f34df500
+'DyckGraph.common_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.sum_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.balance' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Weights.lean SHA256 13830ca2b96b07310c7dd13b5488037ea0ef24db526daaf28a170040fa6094fb
+'DyckGraph.potential_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.layer_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Energy.lean SHA256 638bbebb9ed5372d8122d69b7c440e26565fb0ad6d4df9513bb99f28a85d5270
+'DyckGraph.raw_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.clique_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.star_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Moments.lean SHA256 a1d8cbb61074b757c736dab568a2ae17704e31b56c08c1619adf48e8ae01fa85
+'DyckGraph.avg_potential' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.avg_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.energy_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.variance_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.covariance_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Split.lean SHA256 173df374db9ab50c4da3873cf6e3326258869fc531e15b7a3c560810ea92011d
+'DyckGraph.split_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.oneSlot_concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TwinLayers.lean SHA256 0151da5bb62a5f557698c38d3e08ca93815a45041ec93c4090d7f13d37fb59d5
+'DyckGraph.forceEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.adj_force' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.matched' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.cloned' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+TwinEnergy.lean SHA256 14c90301622d9c86184152510138bced434792f4d6a81b090f5f8a5fd3ade791
+'DyckGraph.twin_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.twin_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.twin_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Mixture.lean SHA256 58f41e79a1acf1bafa8dbc9b6aecac71b7871e5493113a2370d67ad2c3a2b2ee
+'DyckGraph.mixture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.twin_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Shifted.lean SHA256 9493c469a533634b990043dc606c5733ed75052990bf6e5067dc069c5d647e06
+'DyckGraph.joined_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.shifted_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.shifted_stars' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Clone.lean SHA256 1910454d24b95a2503818f65fff57163ae66c8c4cd61a9867f4497713a712256
+'DyckGraph.clone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.twoSlot_concrete' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Base.lean SHA256 dc423fb411acaf873ae912fb55e51339130644f9bcb9d1db233c16ba58298958
+'DyckGraph.center_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.rank_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Pairs.lean SHA256 1ef7ce2c6596615f92ef76f70bb0c0f8ade58418b6bd2970ef6d4d1aeadc6e9b
+'DyckGraph.pair_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.fiber_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.double_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+RankTwo.lean SHA256 5d1b00399fcb2e37c32685b40273fc304b145620d734c9bd79115a3a0155bb8e
+'DyckGraph.energy_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.lift_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.rows_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.rank_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+PairPotential.lean SHA256 94ecfec7993f72eaaf4c77746c56ceca20a100498f24628767ea774e4578a5ae
+'DyckGraph.potential_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Cells.lean SHA256 f3ad35b8750d146acb18baf945134202b5dfbf9c2bb9a54406a6299c4c61740c
+'DyckGraph.table_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.row_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.table_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Witness.lean SHA256 4daa0521a428ccf059709976106c8db25bb9cc623d514f267bee6d4edae06b1b
+'DyckGraph.residual_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.witness_id' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.witness_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Poisson.lean SHA256 5fe6d34f590bee5d31840895721cd5fdd8dbbaf51598ae05fa308bc16c3a4d0a
+'DyckGraph.poisson_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.poisson' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.rank_two_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GraphTheorem.lean SHA256 c8d9a6ef4d25c44b6819496e48fff255126239c00eb2eb0f6c4da15f1ba9ec46
+'DyckGraph.rank_three_head_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.of_three_estimates' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Schur.lean SHA256 83d22015f6d558f7ee4f7b88279a679692536c2aeab495abbba7e72d80f49d23
+'DyckGraph.schur_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+FiniteData.lean SHA256 3d5f8805d0b3e4d75042d0d49e405acbf6657cf3a600373782e4f734e8331dbb
+'DyckGraph.height_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.count_44' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Case33.lean SHA256 1527556be3c287545ff3cd4054c4203933747e337f982e8a8a313dcc0e55e089
+'DyckGraph.checked_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.complete_33' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Case43.lean SHA256 18d7858fcb6ab212110f879749e6a64f9e6e0c07bdc3ab9dfb1ef3021d737e32
+'DyckGraph.checked_43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.complete_43' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Case44.lean SHA256 702f34dd29675ce86bc5b73448df91f51a98dc9b1c9c90bb3add889d80cf4641
+'DyckGraph.complete_44' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Data44.lean SHA256 c7811252d7fbb3168663fd72e5776715cc2005630b267d476a56e447acec6d22
+'DyckGraph.centered44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.total44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.equation44' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Laplacian.lean SHA256 eadafbf9002dea62aa4c926fd7a3a72d0142f650e0c5d0866cbbc5796f664cf3
+'DyckGraph.raw_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.matrix_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Certified.lean SHA256 b3d9998d0e05569445c0ee8856ebee932c06accefd01c53e44025b730c06377a
+'DyckGraph.form_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.certified' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Resolvent.lean SHA256 681b1f39a37b285c2669b7a7e0cc7f4bae079c79764c73c1a53a4da48f1aa952
+'DyckGraph.defect_lap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.poisson_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+SmallRanks.lean SHA256 9c22c6db5aa67be7ee68da1604e749a68cfe6c579a6e9ced0e6cbba0aedc42ee
+'DyckGraph.estimate33' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.estimate43' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.poincare44' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+GraphLower.lean SHA256 161099472534e1e41da2ec6cdc9bd4f3a6dc871462b7be3a2a5eda8c2a64ef28
+'DyckGraph.solved44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.estimate44' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.graph_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Sharp.lean SHA256 90fbad534838db686597f70feb37cc5f81a46fa7b2fa8e3ddc9d1a84257805e7
+'DyckGraph.graph_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.lap_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.last_exclusive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.last_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.contrast_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+DyckWords.lean SHA256 4c18e3d2cdf8750df681efe13584abe04a29c273803f77cbeb913bf03c59e65e
+'DyckGraph.expanded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.wordEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.word_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.word_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.dyck_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.proposal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Clean build finished 2026-12-14T08:34:25+00:00
+43 modules and 127 axiom reports passed.
+Scope: sharp Poincare inequality for G(a,r) and balanced Dyck words.
+The final theorem includes both the lower bound and attainment.

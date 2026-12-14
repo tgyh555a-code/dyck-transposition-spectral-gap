@@ -7,11 +7,13 @@ open Finset
 variable {K : Type*} [Field K] [LinearOrder K] [IsStrictOrderedRing K]
 set_option maxHeartbeats 1600000
 
-def clique (S : Finset ℕ) (f : ℕ → K) : K :=
+variable {α : Type}
+
+def clique (S : Finset α) (f : α → K) : K :=
   (∑ i ∈ S, ∑ j ∈ S, (f i - f j)^2)/2
 
 omit [LinearOrder K] [IsStrictOrderedRing K] in
-theorem starIdentity (S : Finset ℕ) (f : ℕ → K) (h2 : (2:K) ≠ 0) :
+theorem starIdentity (S : Finset α) (f : α → K) (h2 : (2:K) ≠ 0) :
     clique S f = (S.card:K)*(∑ i ∈ S, f i^2) - (∑ i ∈ S, f i)^2 := by
   unfold clique
   rw [div_eq_iff h2]
@@ -19,7 +21,7 @@ theorem starIdentity (S : Finset ℕ) (f : ℕ → K) (h2 : (2:K) ≠ 0) :
     sum_const, nsmul_eq_mul, ← sum_mul]
   ring
 
-theorem starBound (S : Finset ℕ) (f : ℕ → K) (t m : K)
+theorem starBound (S : Finset α) (f : α → K) (t m : K)
     (hm : 0 < m) (hb : (S.card:K) ≤ m) :
     clique S f / m + 2*t*(∑ i ∈ S, f i) - t^2*(S.card:K) ≤ ∑ i ∈ S, f i^2 := by
   have hn : 0 ≤ ∑ i ∈ S, (f i-t)^2 := sum_nonneg (fun _ _ => sq_nonneg _)
@@ -36,9 +38,11 @@ theorem starBound (S : Finset ℕ) (f : ℕ → K) (t m : K)
 /-- A finite family of stars. The entry v i j is leaf minus center.
 The positive normalization is a common multiplier for all sums. -/
 structure Stars (K : Type*) where
-  centers : Finset ℕ
-  leaves : ℕ → Finset ℕ
-  v : ℕ → ℕ → K
+  Center : Type
+  Leaf : Type
+  centers : Finset Center
+  leaves : Center → Finset Leaf
+  v : Center → Leaf → K
   norm : K
 
 namespace Stars
@@ -74,4 +78,3 @@ end Stars
 #print axioms starIdentity
 #print axioms Stars.centered
 end DyckStep
-

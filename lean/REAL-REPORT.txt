@@ -1,0 +1,7 @@
+Real-valued specialization using the existing graph modules.
+2026-12-14T08:30:55+00:00
+Lean 4.19.0, Mathlib c44e0c8ee63ca166450922a373c7409c5d26b00b
+RealGap.lean SHA256 4297e90068620541ba66b6b6071ef11cfe4aa7f7602fc24fee8fca70d8c2c6ee
+'DyckGraph.real_graph_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.real_dyck_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DyckGraph.real_proposal_gap' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,7 @@
+Lean 4.19.0 (6caaee842e94)
+Replayed local project oleans on top of the external imports only.
+Scope: 43 core modules through DyckWords. RealGap was checked separately.
+Replay.lean SHA256 815cf807eb45fe6656a1d7ead19435422eb7363600efff6007e1e194c0ab5c15
+Completion observed 2026-12-14 08:35:55 UTC
+Kernel replay passed for 967 declarations from 43 modules.
+Replayed DyckGraph.graph_lower, graph_gap, dyck_gap and proposal_gap.

@@ -3,7 +3,7 @@ Run certificate.py separately for the three full labelled matrices.
 """
 from pathlib import Path
 import sys
-sys.path.insert(0, str(Path(__file__).parent / ".deps"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / ".deps"))
 import sympy as s
 
 a, r = s.symbols("a r")

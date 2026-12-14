@@ -13,7 +13,7 @@ Quotient resolvent at (4,4) gives 1704277326315216682219/3038666462471329162200 
 Dyck bijections at n=2,...,9: OK
 Layer, degree, mean and edge checks for 30 parameter pairs: OK
 
-algebra.py SHA256 2e196188df006f11ff2e4c9e4c6cd586ef867b97f84d94a0cb1f025be25727d9
+algebra.py SHA256 184fce7ebc46ed090eb3cad83d639351bea1af36a1ad352f96b727f21d57cff6
 Rank two, all a >= 5: OK
 Mean, completed square, and all three recursion coefficients: OK
 Two unbounded polynomial regions: OK
@@ -22,8 +22,8 @@ r=6  y3=55/28  required y4=5039/7980  required y5=113/342
 r=7  y3=31/18  required y4=260/459  required y5=7949/26649
 All exceptional scalar transitions: OK
 
-Lean clean-build report SHA256 a884cb95158add655ec984eda32804a8e050b05a5e207502c560629e7a9ae77a
-Clean build started 2026-12-13T13:35:39+00:00
+Lean clean-build report SHA256 3709a1cde289f87ef20acc737ce679c0d1d8d0789f675a318597b5377ad864ac
+Clean build started 2026-12-13T14:59:32+00:00
 Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
 Toolchain leanprover/lean4:v4.19.0
 mathlib lake-manifest.json SHA256 5c6421b650bc87a2427a892a39e5522dc44543ca4ac1bd6e9f08d536c044a752
@@ -67,7 +67,7 @@ Induction.lean SHA256 1c0480397bf45e3e8658c7143d553d3c8aba1fdd8246009b76dd81ef09
 'DyckStep.twoSlot' depends on axioms: [propext, Classical.choice, Quot.sound]
 'DyckStep.conditionalInduction' depends on axioms: [propext, Classical.choice, Quot.sound]
 
-Clean build finished 2026-12-13T13:37:14+00:00
+Clean build finished 2026-12-13T15:01:11+00:00
 8 modules and 22 axiom reports passed.
 Scope: conditional induction for abstract moments, with Inputs required.
 No unconditional theorem for the concrete Dyck graph is asserted here.
